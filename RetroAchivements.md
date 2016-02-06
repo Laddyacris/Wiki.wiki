@@ -50,11 +50,11 @@ Voici la liste des emulateurs/core qui fonctionnent avec retroarch/retoachivemen
 Afficher le menu d'emulationstation ( bouton start)
 
 Options jeux > advanced >  
-NES > EMULATEUR LIBRETRO > CORE QUICKNES  
-SNES > EMULATEUR LIBRETRO > CORE SNES9X_NEXT  
-GB/GBC/GBA > DEFAULT 
-MEGADRIVE > DEFAULT  
-PCENGINE >DEFAULT 
+* NES > EMULATEUR LIBRETRO > CORE QUICKNES  
+* SNES > EMULATEUR LIBRETRO > CORE SNES9X_NEXT  
+* GB/GBC/GBA > DEFAULT 
+* MEGADRIVE > DEFAULT  
+* PCENGINE >DEFAULT 
 
 Voici à quoi peut ressembler votre page sur retroachivements, ou vous trouvez les challenges à obtenir.
 
