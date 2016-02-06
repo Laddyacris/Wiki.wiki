@@ -4,7 +4,7 @@ Le site internet [retroachivements.org](http://www.retroachivements.org) propose
 
 Cette fonctionnalité de challenge a été ajouté il y a peu à retroarch.
 
-### **Création un compte : **
+### **Création un compte** :
 Vous devez [créer un compte](http://retroachievements.org/createaccount.php) sur le site [retroachivements.org](http://www.retroachivements.org).
 
 Noter votre pseudonyme (Username) et votre mot de passe (password) dans un coin car ils vont servir à configurer retroachivements dans retroarch.
@@ -15,7 +15,7 @@ Ouvrir le menu de retroarch (hotkey+B)
 
 Configurer la sauvegarde des modifications dans retroarch  
 
-Settings > Configuration > save Configuration On Exit > ON
+`Settings > Configuration > save Configuration On Exit > ON`
 
 Attention toutes les modifications seront sauvegardées à partir de ce moment là.
 
@@ -23,7 +23,7 @@ Activation de retroachivements
 
 settings > retroachievements
 
-mettre > enable > on
+mettre > `enable > on`
 
 Sortir de retroarch avec hotkey+B.
 
@@ -32,7 +32,9 @@ Editer le fichier retroarchcustom.cfg via putty ou winscp(notepad++ requis)
 Ajout ses 3 lignes en remplaçant pseudonyme et motdepasse par ceux créer lors de votre inscription.
 
 `cheevos_username = pseudonyme`
+
 `cheevos_password = motdepasse`
+
 `cheevos_enable = true`
 
 Sauvegarde votre retroarchcustom.cfg, rebooter votre recalbox.
