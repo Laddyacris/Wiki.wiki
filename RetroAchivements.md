@@ -27,7 +27,7 @@ mettre > `enable > on`
 
 Sortir de retroarch avec hotkey+B.
 
-Editer le fichier retroarchcustom.cfg¨
+### **Editer le fichier retroarchcustom.cfg**
 
 via ssh avec putty et le commande nano
 
@@ -39,11 +39,11 @@ ou
 
 Ajout ses 3 lignes en remplaçant pseudonyme et motdepasse par ceux créer lors de votre inscription.
 
-```cheevos_username = pseudonyme
+`cheevos_username = pseudonyme`
 
-cheevos_password = motdepasse
+`cheevos_password = motdepasse`
 
-cheevos_enable = true```
+`cheevos_enable = true`
 
 Sauvegarder votre retroarchcustom.cfg, rebooter votre recalbox.
 
