@@ -52,7 +52,7 @@ Afficher le menu d'emulationstation ( bouton start)
 Options jeux > advanced >  
 NES > EMULATEUR LIBRETRO > CORE QUICKNES  
 SNES > EMULATEUR LIBRETRO > CORE SNES9X_NEXT  
-GBA > EMULATEUR LIBRETRO > CORE MGBA  
+GB/GBC/GBA > DEFAULT 
 MEGADRIVE > DEFAULT  
 PCENGINE >DEFAULT 
 
