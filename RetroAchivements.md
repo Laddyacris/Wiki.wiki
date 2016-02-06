@@ -27,17 +27,25 @@ mettre > `enable > on`
 
 Sortir de retroarch avec hotkey+B.
 
-Editer le fichier retroarchcustom.cfg via putty ou winscp(notepad++ requis)
+Editer le fichier retroarchcustom.cfg¨
+
+via ssh avec putty et le commande nano
+
+`nano /recalbox/share/system/configs/retroarch/retroarchcustom.cfg`
+
+ou
+
+[winscp avec l'éditeur Notepad++](https://github.com/recalbox/recalbox-os/wiki/acces-via-WinSCP-%28FR%29)
 
 Ajout ses 3 lignes en remplaçant pseudonyme et motdepasse par ceux créer lors de votre inscription.
 
-`cheevos_username = pseudonyme`
+```cheevos_username = pseudonyme
 
-`cheevos_password = motdepasse`
+cheevos_password = motdepasse
 
-`cheevos_enable = true`
+cheevos_enable = true```
 
-Sauvegarde votre retroarchcustom.cfg, rebooter votre recalbox.
+Sauvegarder votre retroarchcustom.cfg, rebooter votre recalbox.
 
 
 Configuration des emulateurs/core compatible avec retroachivements.
@@ -69,4 +77,3 @@ Pour visionner les challenges/trophées dans retroach , il suffit d'activer le m
 Quick Menu > Achivements list
 
 Vous trouverez la liste des jeux compatibles sur [cette page](http://retroachievements.org/gameList.php) 
-
