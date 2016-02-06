@@ -3,7 +3,7 @@
 Le site internet [retroachivements.org](http://www.retroachivements.org) propose des challenges/succès/trophées sur les plateformes tels NES, SNES, GB, GBC, GBA, Megadrive/Genenis, PCengine.  
 Cette fonctionnalité de challenge a été ajouté il y a peu à retroarch.
 
-### **Création un compte** :
+### **Création D'un compte** :  
 Vous devez [créer un compte](http://retroachievements.org/createaccount.php) sur le site [retroachivements.org](http://www.retroachivements.org).
 
 Noter votre pseudonyme (Username) et votre mot de passe (password) dans un coin car ils vont servir à configurer retroachivements dans retroarch.
