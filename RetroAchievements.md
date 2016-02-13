@@ -8,23 +8,20 @@ Vous devez [créer un compte](http://retroachievements.org/createaccount.php) su
 
 Noter votre pseudonyme (Username) et votre mot de passe (password) dans un coin car ils vont servir à configurer retroachivements dans retroarch.
 
-### **Activation du compte dans retroarch sous recalboxOS 4.0.0 uniquement** 
+### **Activation du compte dans Emulationstation sous recalboxOS 4.0.0** 
 
-Ouvrir le menu de retroarch (hotkey+B)
+Brancher votre clavier   
+Ouvrir le menu d'emulationstation (bouton start)
 
-Configurer la sauvegarde des modifications dans retroarch  
+Aller dans   
 
-`Settings > Configuration > save Configuration On Exit > ON`
+`Options Jeux> Options de Retroachievements > ON`   
+`Nom Utilisateur > mettrer votre pseudonyme`   
+`Mot de passe > votremotdepasse`  
 
-Attention toutes les modifications seront sauvegardées à partir de ce moment là.
+### **Activation du compte manuellement sous recalboxOS 4.0.0** 
 
-Activation de retroachievements  
-settings > retroachievements  
-mettre > `enable > on`  
-
-Sortir de retroarch avec hotkey+B.
-
-### **Editer le fichier retroarchcustom.cfg**
+### **Editer le fichier recalbox.conf**
 
 via ssh avec putty et le commande nano
 
