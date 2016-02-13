@@ -28,17 +28,19 @@ Sortir de retroarch avec hotkey+B.
 
 via ssh avec putty et le commande nano
 
-`nano /recalbox/share/system/configs/retroarch/retroarchcustom.cfg`  
+`nano /recalbox/share/system/recalbox.conf`  
 ou  
 [winscp avec l'éditeur Notepad++](https://github.com/recalbox/recalbox-os/wiki/acces-via-WinSCP-%28FR%29)  
 
 Ajout ses 3 lignes en remplaçant pseudonyme et motdepasse par ceux créer lors de votre inscription.  
 
-`cheevos_username = pseudonyme`  
-`cheevos_password = motdepasse`  
-`cheevos_enable = true`  
+`## Enable retroarchievements (0,1)`   
+`## Set your www.retroachievements.org username/password`   
+`global.retroachievements=1`   
+`global.retroachievements.username=pseudonyme`   
+`global.retroachievements.password=motdepasse`   
 
-Sauvegarder votre retroarchcustom.cfg, rebooter votre recalbox.  
+Sauvegarder votre recalbox.conf, rebooter votre recalbox.  
 
 
 ### **Configuration des émulateurs/core compatible avec retroachievements.**
@@ -53,8 +55,8 @@ Options jeux > advanced >
 * NES > EMULATEUR LIBRETRO > CORE QUICKNES  
 * SNES > EMULATEUR LIBRETRO > CORE SNES9X_NEXT  
 * GB/GBC/GBA > DEFAULT 
-* MEGADRIVE > DEFAULT  
-* PCENGINE >DEFAULT 
+* MEGADRIVE > DEFAULT (picodrive) 
+* PCENGINE >DEFAULT
 
 Voici à quoi peut ressembler votre page sur retroachievements, ou vous trouvez les challenges à obtenir.
 
