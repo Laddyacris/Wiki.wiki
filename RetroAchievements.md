@@ -21,8 +21,8 @@ Aller dans
 
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/menu_es_retroachievements2.png)   
 
-`Retroachievements > ON`
-`Nom Utilisateur > mettre votre pseudonyme`   
+`Retroachievements > ON`   
+`Nom Utilisateur > mettre votre pseudonyme`    
 `Mot de passe > votre mot de passe`  
 
 ### **Activation du compte manuellement sous recalboxOS 4.0.0** 
