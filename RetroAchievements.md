@@ -16,7 +16,13 @@ Ouvrir le menu d'emulationstation (bouton start)
 Aller dans   
 
 `Options Jeux> Options de Retroachievements > ON`   
-`Nom Utilisateur > mettrer votre pseudonyme`   
+
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/menu_es_retroachievements1.png)
+
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/menu_es_retroachievements2.png)   
+
+
+`Nom Utilisateur > mettre votre pseudonyme`   
 `Mot de passe > votremotdepasse`  
 
 ### **Activation du compte manuellement sous recalboxOS 4.0.0** 
