@@ -14,7 +14,7 @@ ensuite editer recalbox.conf et modifier le paramètre suivant avec nano :
 
 `nano /recalbox/share/system/recalbox.conf`
 
-Entrer la valeur de votre écran : 
+Entrer la valeur de votre écran :    
 `;global.videomode=CEA 4 HDMI`   
 `global.videomode=DMT 35 HDMI`  
 
