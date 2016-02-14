@@ -1,8 +1,18 @@
 Voici quelques astuces pour régler votre écran avec le format souhaité.
 
+**### Si vous obtenez un écran noir :    **
+
+éditez le fichier /boot/config.txt, et commentez la ligne
+`hdmi_drive=2`   
+avec un # :   
+`#hdmi_drive=2`   
+
+
 [Connectez-vous en ssh via Putty](https://github.com/recalbox/recalbox-os/wiki/acces-via-WinSCP-%28FR%29)
 
-Trouver la résolution de votre écran avec la commande suivante : 
+
+
+### **Trouver la résolution de votre écran avec la commande suivante : **
 
 `tvservice -m DMT`
 
@@ -19,7 +29,7 @@ Entrer la valeur de votre écran :
 `global.videomode=DMT 35 HDMI`  
 
 
-et enfin toujours dans recalbox.conf, régler la résolution de chaque emulateur : 4/3
+et enfin toujours dans recalbox.conf, régler la résolution de chaque emulateur : 4/3 ou 5/4
 
 `## Set ratio for all emulators (auto,4/3,16/9,16/10,custom)`   
 `global.ratio=4/3`   
