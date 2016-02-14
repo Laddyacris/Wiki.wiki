@@ -15,11 +15,11 @@ ensuite editer recalbox.conf et modifier le paramètre suivant avec nano :
 `nano /recalbox/share/system/recalbox.conf`
 
 Entrer la valeur de votre écran : 
-`;global.videomode=CEA 4 HDMI`
-`global.videomode=DMT 35 HDMI`
+`;global.videomode=CEA 4 HDMI`   
+`global.videomode=DMT 35 HDMI`  
 
 
 et enfin toujours dans recalbox.conf, régler la résolution de chaque emulateur : 4/3
 
-## Set ratio for all emulators (auto,4/3,16/9,16/10,custom)
-global.ratio=4/3
+`## Set ratio for all emulators (auto,4/3,16/9,16/10,custom)`   
+`global.ratio=4/3`   
