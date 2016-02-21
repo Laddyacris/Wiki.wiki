@@ -7,12 +7,14 @@ Sous Mac et linux, ou utilisateur de safari sous windows : `http://recalbox.loca
 
 Si cela ne fonctionne pas, vous pouvez utiliser l'adresse IP de votre recalbox :    
 
-Pour connaitre son adresse ip > Menu Emulationstation (bouton start) > Option réseau > IP Adress   
+Pour connaitre son adresse ip > Menu Emulationstation (bouton start) > Option réseau > Adresse IP  
+
+**Interface : **    
 
 <a href="http://www.zimagez.com/zimage/recalboxmanager01.php" target="_blank" title="Gérer votre rpi "><img src="http://www.zimagez.com/miniature/recalboxmanager01.png" alt="Gérer votre rpi " /></a>   
 
-**Il permet de ** 
 
+**Il permet de :**    
 * Monitorer votre rpi
 * Modifier recalbox.conf
 * Lancer le gamepad virtuel (pratique pour configurer en 5min sa recalbox pour la 1ère utilisation) via smartphone ou tablet uniquement   
