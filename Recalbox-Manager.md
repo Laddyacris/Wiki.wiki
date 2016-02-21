@@ -7,7 +7,8 @@ Sous Mac et linux, ou utilisateur de safari sous windows : `http://recalbox.loca
 
 Si cela ne fonctionne pas, vous pouvez utiliser l'adresse IP de votre recalbox :    
 
-Pour connaitre son adresse ip > Menu Emulationstation (bouton start) > Option réseau > Adresse IP  
+Pour connaitre son adresse ip > Menu Emulationstation (bouton start) > Option réseau > Adresse IP    
+
 
 **Interface : **    
 
