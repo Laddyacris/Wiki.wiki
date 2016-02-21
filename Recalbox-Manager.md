@@ -23,8 +23,9 @@ Ouvrir son navigateur internet et taper : `192.168.x.x ou http:\\192.168.X.X ou 
 
 **Gamepad Virtuel :**    
 Pour y accèder directement il suffit de saisir l'ip de votre recalbox avec le port 8080   
-`http://192.168.0.X:8080 ou http://recalbox:8080`
-Consulter le manuel d'utilisation [ici](https://github.com/recalbox/recalbox-os/wiki/Virtual-Gamepad-%28EN%29)
+`http://192.168.0.X:8080 ou http://recalbox:8080`   
+
+Consulter le manuel d'utilisation [ici](https://github.com/recalbox/recalbox-os/wiki/Virtual-Gamepad-%28EN%29)    
 
 
 Le github pour les retours : https://github.com/recalbox/recalbox-manager
