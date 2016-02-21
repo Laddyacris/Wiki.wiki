@@ -1,12 +1,13 @@
 Recalbox Manager est une interface web pour accéder à votre recalbox via un smartphone , une tablette ou votre PC.
 
-Pour vous connecter il suffit de saisir dans votre navigateur web l'adresse IP de votre recalbox ou simplement son nom     
+Pour vous connecter il suffit de saisir dans votre navigateur web simplement son nom :     
+
+Sous windows (IE, CHROME, FIREFOX) : `http://recalbox`    
+Sous Mac et linux, ou utilisateur de safari sous windows : `http://recalbox.local/`  
+
+Si cela ne fonctionne pas, vous pouvez utiliser l'adresse IP de votre recalbox :    
 
 Pour connaitre son adresse ip > Menu Emulationstation (bouton start) > Option réseau > IP Adress   
-
-
-Ouvrir son navigateur internet et taper : `192.168.x.x ou http:\\192.168.X.X ou http://recalbox/`
-Sous Mac et linux, ou utilisateur de safari sous windows cette adresse peut fonctionner aussi : `http://recalbox.local/`
 
 <a href="http://www.zimagez.com/zimage/recalboxmanager01.php" target="_blank" title="Gérer votre rpi "><img src="http://www.zimagez.com/miniature/recalboxmanager01.png" alt="Gérer votre rpi " /></a>   
 
