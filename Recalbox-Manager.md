@@ -15,7 +15,7 @@ Il permet de :
 
 * Monitorer votre rpi
 * Modifier recalbox.conf
-* Lancer le gamepad virtuel (pratique pour configurer en 5min sa recalbox pour la 1ère utilisation)
+* Lancer le gamepad virtuel (pratique pour configurer en 5min sa recalbox pour la 1ère utilisation) via smartphone ou tablet uniquement   
 * Consulter les logs de recalbox.
 
 Il permet de par glisser déposer :   
