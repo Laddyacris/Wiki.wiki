@@ -32,4 +32,4 @@ Entrer la valeur de votre écran :
 et enfin toujours dans recalbox.conf, régler la résolution de chaque emulateur : 4/3 ou 5/4
 
 `## Set ratio for all emulators (auto,4/3,16/9,16/10,custom)`   
-`global.ratio=4/3`   
+`global.ratio=custom`   
