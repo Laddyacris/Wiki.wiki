@@ -2,12 +2,12 @@ Salut
 juste un pense bête de mes tests matinaux pour ecrire un wiki plus tard.
 
 L'option Save Game Remap file permet de créer un mapping personnalisé pour un jeu dédié. 
-Malheurseusement cette option n'est pas disponible pour tous les cores , elle est absente notamment de core mame 2003 mais est prévu par la team libretro.
-
-Les informations de mapping crée un fichier `/recalbox/share/system/.config/retroarch/remap/system/name_game.rmp` contenant les informations inputs de chaque joueur : 
-
+Malheurseusement cette option n'est pas disponible pour tous les cores.   
+   
+Les informations de mapping crée un fichier `/recalbox/share/system/.config/retroarch/remap/system/name_game.rmp`    contenant les informations inputs de chaque joueur :    
+   
 EXEMPLE 1943KAI sous FBA LIBRETRO : /recalbox/share/system/.config/retroarch/remap/FBA Alpha/1943kai.rmp
-`
+```
 input_player1_b = "8"
 input_player1_y = "0"
 input_player1_select = "2"
@@ -108,32 +108,26 @@ input_player5_l_x = "0"
 input_player5_l_y = "1"
 input_player5_r_x = "2"
 input_player5_r_y = "3"
-`
+```   
+   
 
+Pour modifier le mapping :   
+Menu retroarch &gt; hotkey+B   
+Quick Menu &gt; Core inputs options    
+<a href="http://www.zimagez.com/zimage/coreoption.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/coreoption.png" alt="Visionner l'image" /></a>    
 
+Modifier l'attribution des boutons   
+Exemple : j'ai attribué user 1 fire sur le bouton B et les bombs sur le bouton A   
+<a href="http://www.zimagez.com/zimage/coreinputcoptions.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/coreinputcoptions.png" alt="Visionner l'image" /></a>   
+   
+   
+Utiliser le chargement automatique core option :    
 
+Save ON EXIT > ON   
+User per-game core option > ON  
+Load Remap file auto > ON   
+<a href="http://www.zimagez.com/zimage/configuration4.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/configuration4.png" alt="Visionner l'image" /></a>   
 
-
-
-
-
-Pour modifier le mapping :
-Menu retroarch &gt; hotkey+B
-Quick Menu &gt; Core inputs options 
-<a href="http://www.zimagez.com/zimage/coreoption.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/coreoption.png" alt="Visionner l'image" /></a>
-
-Modifier l'attribution des boutons
-Exemple : j'ai attribué user 1 fire sur le bouton B et les bombs sur le bouton A
-<a href="http://www.zimagez.com/zimage/coreinputcoptions.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/coreinputcoptions.png" alt="Visionner l'image" /></a>
-
-
-Utiliser le chargement automatique core option : 
-
-Save ON EXIT &gt; ON
-User per-game core option &gt; ON
-Load Rempa file auto &gt; ON
-<a href="http://www.zimagez.com/zimage/configuration4.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/configuration4.png" alt="Visionner l'image" /></a>
-
-Sortir du menu retroarch
-Pour vérifier que l'option est bien activé, sortir du jeu, et relancer le.
-Le fichier est automatiquement rechargé si il est disponible.
+Sortir du menu retroarch   
+Pour vérifier que l'option est bien activé, sortir du jeu, et relancer le.   
+Le fichier est automatiquement rechargé si il est disponible.   
