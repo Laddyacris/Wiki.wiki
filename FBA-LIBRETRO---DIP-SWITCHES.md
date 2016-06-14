@@ -22,7 +22,8 @@ Un fichier de configuration sera disponible dans `/recalbox/share/system/configs
    
 Contenu :    
    
-```pce_nospritelimit = "disabled"
+```
+pce_nospritelimit = "disabled"
 pce_keepaspect = "enabled"
 pce_cddavolume = "100"
 pce_adpcmvolume = "100"
