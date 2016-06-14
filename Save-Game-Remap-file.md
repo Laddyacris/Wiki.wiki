@@ -1,6 +1,8 @@
 Salut
 juste un pense bête de mes tests matinaux pour ecrire un wiki plus tard.
 
+###FBA LIBRETRO   
+   
 L'option Save Game Remap file permet de créer un mapping personnalisé pour un jeu dédié. 
 Malheurseusement cette option n'est pas disponible pour tous les cores.   
    
