@@ -326,7 +326,8 @@ Il fait une copie du fichier `/recalbox/system/configs/retroarch/core/retroarch-
    
 exemple   
    
-```fba-dipswitch-gunbird-Coin_slot = "(Default) Same"
+```
+fba-dipswitch-gunbird-Coin_slot = "(Default) Same"
 fba-dipswitch-gunbird-Coin_1 = "(Default) 1 coin = 1 credit"
 fba-dipswitch-gunbird-Coin_2 = "(Default) 1 coin = 1 credit"
 fba-dipswitch-gunbird-Continue_coin = "(Default) Normal mode"
@@ -336,4 +337,5 @@ fba-dipswitch-gunbird-Difficulty = "Easy"
 fba-dipswitch-gunbird-Number_of_fighters = "(Default) 3"
 fba-dipswitch-gunbird-Extend_fighters = "(Default) Every 400,000 points"
 fba-dipswitch-gunbird-Test_mode = "(Default) Off"
-fba-dipswitch-gunbird-Region = "(Default) World"```    
+fba-dipswitch-gunbird-Region = "(Default) World"
+```    
