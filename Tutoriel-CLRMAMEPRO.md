@@ -70,7 +70,7 @@ Une fois fait cliquez sur Set default.
 
 ## Utilisation de la fonction Rebuild pour créer votre romset merged.  
 
-1.Cliquer sur le bouton scanner, Décocher samples, chd, et choisir Merged Set, fermer la fenêtre en cliquant sur le croix en haut à droite.     
+1. Cliquer sur le bouton scanner, Décocher samples, chd, et choisir Merged Set, fermer la fenêtre en cliquant sur le croix en haut à droite.     
 <a href="http://www.zimagez.com/zimage/scanner8.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/scanner8.png" alt="Visionner l'image" /></a>   
 
 2. Cliquer sur Rebuild    
