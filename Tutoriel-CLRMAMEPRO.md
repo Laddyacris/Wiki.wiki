@@ -15,7 +15,7 @@ L'idée créer des tutos clrmamepro en quelques clics :
 | 4.0.0 | Libretro | Fba 0.2.9.37| clrmamepro dat| /recalbox/share/roms/fba_libretro |neogeo.zip|
 | 4.0.0 | Libretro | FBA 0.2.97.37 neogeo | | /recalbox/share/roms/neogeo |neogeo.zip|
 | 4.0.0 | Libretro | mame2003 neogeo | | /recalbox/share/roms/neogeo|neogeo.zip|
-| 4.1.0 | Libretro | FBA 0.2.97.38 | | /recalbox/share/roms/neogeo|neogeo.zip |   
+| 4.1.0 | Libretro | FBA 0.2.97.38 | | /recalbox/share/roms/fba_libretro|neogeo.zip |   
 
 
 /!\ Un rom arcade au format zip ne doit jamais être décompressé. /!\ 
