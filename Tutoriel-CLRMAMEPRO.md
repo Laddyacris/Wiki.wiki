@@ -33,8 +33,8 @@ Il existe des jeux de "2 formats" différents que l'on appelle rom parente et ro
 Un rom clone a besoin de la rom parent pour fonctionner.
 
 Exemple : Jeu <a href="http://www.mamedb.com/list.php?fuzzy_name=metal+slug">metal slug 4</a>
-`Metal Slug 4 (NGH-2630)  (clone of: mslug4) 	 	mslug4h.zip	 	
-Metal Slug 4 (NGM-2630)  	                        mslug4.zip`
+```Metal Slug 4 (NGH-2630)  (clone of: mslug4) 	 	mslug4h.zip	 	
+Metal Slug 4 (NGM-2630)  	                        mslug4.zip```
 
 
 mslug4.zip est la rom parente, mslug4h.zip est une rom clone. La rom clone  est dépendante de celle.ci.
