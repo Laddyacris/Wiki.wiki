@@ -10,7 +10,7 @@ L'idée créer des tutos clrmamepro en quelques clics :
 Tableau des versions disponibles sur Recalbox manque la version de RPI j'ai pas parlé de imame4all et piFBA.   
    
 | Version | emulateur | Core | Dat Files | Path | Gamelist | Bios |   
-| :--------------: | :--------------: | :--------------: |
+| :--------------: | :--------------: | :--------------: |    
  | 4.0.0 | Libretro  | Mame2003 |  <a href="https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/mame/clrmamepro/mame2003/mame2003.dat">clrmamepro dat</a> | /recalbox/share/roms/mame|   
 |4.0.0 | Libretro  | Fba 0.2.9.37| <a href="https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/fba_0.2.97.37.dat">clrmamepro dat</a>|    /recalbox/share/roms/fba_libretro | <a href="https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/fba_libretro_gamelist.txt">gamelist</a>|
 
