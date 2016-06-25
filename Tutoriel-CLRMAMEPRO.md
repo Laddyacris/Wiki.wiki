@@ -7,7 +7,7 @@ L'idée créer des tutos clrmamepro en quelques clics :
 - Séparer son romset en fonction d'un système (neogeo)
 - Créer un fichier dat, une gamelist.
 
-Tableau des versions disponibles sur Recalbox manque la version de RPI j'ai pas parlé de imame4all et piFBA.  
+###Tableau des versions disponibles sur Recalbox manque la version de RPI j'ai pas parlé de imame4all et piFBA.  
 
 | Version | emulateur | Core | Dat Files | Path | Gamelist | Bios |   
 | :--------------: | :--------------: | :--------------: |   
@@ -46,7 +46,11 @@ Les  noms de roms clones sont généralement suivie d'une lettre pour les diffé
 <a href="http://www.zimagez.com/zimage/clrmamepro.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/clrmamepro.png" alt="Visionner l'image" /></a>
 
 
-## Différence entre Non-Merged set , Split Set, Merged-Set
+### Différence entre Non-Merged set , Split Set, Merged-Set
+
+Non-Merget set :    
+Split Set :    
+Merged-Set : 
 
 
 
