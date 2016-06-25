@@ -1,5 +1,5 @@
-L'idée créer des tutos clrmamepro en quelques clics :
-
+L'idée créer des tutos clrmamepro en quelques clics :   
+  
 - Introduction rom parent, clone.
 - vérifier son romset
 - Mise à jour de son romset
