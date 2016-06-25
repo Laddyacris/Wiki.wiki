@@ -55,8 +55,8 @@ Merged-Set :
 
 1. Création du profil.
 Chargeur la fichier dat en cliquant sur le bouton Add DatFile   
-   
-<a href="http://www.zimagez.com/zimage/adddatfile.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/adddatfile.png" alt="Visionner l'image" /></a>   
+
+<a href="http://www.zimagez.com/zimage/adddatfile.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/adddatfile.png" alt="Visionner l'image" /></a>      
    
 2. Exemple fichier mame0.780.dat pour mame2003, choisir votre fichier dat.   
 <a href="http://www.zimagez.com/zimage/datfiles.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/datfiles.png" alt="Visionner l'image" /></a>    
@@ -73,7 +73,7 @@ Une fois fait cliquez sur Set default.
 1.Cliquer sur le bouton scanner, Décocher samples, chd, et choisir Merged Set, fermer la fenêtre en cliquant sur le croix en haut à droite.     
 <a href="http://www.zimagez.com/zimage/scanner8.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/scanner8.png" alt="Visionner l'image" /></a>   
 
-2. Cliquer sur Rebuild 
+2. Cliquer sur Rebuild    
 Indiquer la source de vos roms. Vérifier la destination. Choisir Merged Set, décocher remove match source.
 Cliquer sur le bouton Rebuid.   
 <a href="http://www.zimagez.com/zimage/rebuilder.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/rebuilder.png" alt="Visionner l'image" /></a>   
