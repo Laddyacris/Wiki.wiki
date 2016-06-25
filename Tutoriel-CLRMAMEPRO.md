@@ -11,11 +11,11 @@ L'idée créer des tutos clrmamepro en quelques clics :
 
 | Version| Emulateur | Core | Dat Files | Path | Bios | Compatibility list |
 | :--------------: | :--------------: | :--------------: |:--------------: |:--------------: |:--------------: |:--------------: |
-| 4.0.0 | Libretro | Mame2003 | clrmamepro dat | /recalbox/share/roms/mame| neogeo.zip |
-| 4.0.0 | Libretro | Fba 0.2.9.37| clrmamepro dat| /recalbox/share/roms/fba_libretro |neogeo.zip|
-| 4.0.0 | Libretro | FBA 0.2.97.37 neogeo | | /recalbox/share/roms/neogeo |neogeo.zip|
-| 4.0.0 | Libretro | mame2003 neogeo | | /recalbox/share/roms/neogeo|neogeo.zip|
-| 4.1.0 | Libretro | FBA 0.2.97.38 | | /recalbox/share/roms/fba_libretro|neogeo.zip |   
+| 4.0.0 | Libretro | Mame2003 | mame 0.78 dat | /recalbox/share/roms/mame| neogeo.zip |
+| 4.0.0 | Libretro | Fba 0.2.9.37| mame 0.167 dat | /recalbox/share/roms/fba_libretro |neogeo.zip|
+| 4.0.0 | Libretro | FBA 0.2.97.37 neogeo | mame 0.167 dat | /recalbox/share/roms/neogeo |neogeo.zip|
+| 4.0.0 | Libretro | mame2003 neogeo | mame 0.78 dat | /recalbox/share/roms/neogeo|neogeo.zip|
+| 4.1.0 | Libretro | FBA 0.2.97.38 |mame 0.173 dat | /recalbox/share/roms/fba_libretro|neogeo.zip |   
 
 
 /!\ Un rom arcade au format zip ne doit jamais être décompressé. /!\ 
