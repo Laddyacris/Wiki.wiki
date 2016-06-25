@@ -7,8 +7,8 @@ L'idée créer des tutos clrmamepro en quelques clics :
 - Séparer son romset en fonction d'un système (neogeo)
 - Créer un fichier dat, une gamelist.
 
-Tableau des versions disponibles sur Recalbox manque la version de RPI j'ai pas parlé de imame4all et piFBA.   
-   
+Tableau des versions disponibles sur Recalbox manque la version de RPI j'ai pas parlé de imame4all et piFBA.  
+
 | Version | emulateur | Core | Dat Files | Path | Gamelist | Bios |   
 | :--------------: | :--------------: | :--------------: |   
 | 4.0.0 | Libretro  | Mame2003 |  <a href="https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/mame/clrmamepro/mame2003/mame2003.dat">clrmamepro dat</a> | /recalbox/share/roms/mame|   
