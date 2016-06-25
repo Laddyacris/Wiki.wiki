@@ -46,6 +46,8 @@ Les  noms de roms clones sont généralement suivie d'une lettre pour les diffé
 <a href="http://www.zimagez.com/zimage/clrmamepro.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/clrmamepro.png" alt="Visionner l'image" /></a>
 
 
+## Différence entre Non-Merged set , Split Set, Merged-Set
+
 
 
 
