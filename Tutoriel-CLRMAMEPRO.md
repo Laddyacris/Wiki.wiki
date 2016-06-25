@@ -10,13 +10,12 @@ L'idée créer des tutos clrmamepro en quelques clics :
 Tableau des versions disponibles sur Recalbox manque la version de RPI j'ai pas parlé de imame4all et piFBA.   
    
 | Version | emulateur | Core | Dat Files | Path | Gamelist | Bios |   
-| :--------------: | :--------------: | :--------------: |    
- | 4.0.0 | Libretro  | Mame2003 |  <a href="https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/mame/clrmamepro/mame2003/mame2003.dat">clrmamepro dat</a> | /recalbox/share/roms/mame|   
-|4.0.0 | Libretro  | Fba 0.2.9.37| <a href="https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/fba_0.2.97.37.dat">clrmamepro dat</a>|    /recalbox/share/roms/fba_libretro | <a href="https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/fba_libretro_gamelist.txt">gamelist</a>|
-
-|4.0.0 | Libretro | FBA 0.2.97.37 neogeo | | /recalbox/share/roms/neogeo |
-|4.0.0 | Libretro | mame2003 neogeo | | /recalbox/share/roms/neogeo|
-|4.1.0 | Libretro | FBA 0.2.97.38 | | /recalbox/share/roms/neogeo|
+| :--------------: | :--------------: | :--------------: |   
+| 4.0.0 | Libretro  | Mame2003 |  <a href="https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/mame/clrmamepro/mame2003/mame2003.dat">clrmamepro dat</a> | /recalbox/share/roms/mame|   
+| 4.0.0 | Libretro  | Fba 0.2.9.37| <a href="https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/fba_0.2.97.37.dat">clrmamepro dat</a>|    /recalbox/share/roms/fba_libretro | <a href="https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/fba_libretro_gamelist.txt">gamelist</a>|   
+| 4.0.0 | Libretro | FBA 0.2.97.37 neogeo | | /recalbox/share/roms/neogeo |   
+| 4.0.0 | Libretro | mame2003 neogeo | | /recalbox/share/roms/neogeo|   
+| 4.1.0 | Libretro | FBA 0.2.97.38 | | /recalbox/share/roms/neogeo|   
 
 
 /!\ Un rom arcade au format zip ne doit jamais être décompressé. /!\ 
@@ -54,27 +53,27 @@ Les  noms de roms clones sont généralement suivie d'une lettre pour les diffé
 Utilisation de la fonction Rebuild
 
 1. Création du profil.
-Chargeur la fichier dat en cliquant sur le bouton Add DatFile
+Chargeur la fichier dat en cliquant sur le bouton Add DatFile   
+   
+<a href="http://www.zimagez.com/zimage/adddatfile.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/adddatfile.png" alt="Visionner l'image" /></a>   
+   
+2. Exemple fichier mame0.780.dat pour mame2003, choisir votre fichier dat.   
+<a href="http://www.zimagez.com/zimage/datfiles.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/datfiles.png" alt="Visionner l'image" /></a>    
+Cliquer sur le bouton Load/update.   
 
-<a href="http://www.zimagez.com/zimage/adddatfile.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/adddatfile.png" alt="Visionner l'image" /></a>
-
-2. Exemple fichier mame0.780.dat pour mame2003, choisir votre fichier dat.
-<a href="http://www.zimagez.com/zimage/datfiles.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/datfiles.png" alt="Visionner l'image" /></a>
-Cliquer sur le bouton Load/update.
-
-3. Cliquer sur le bouton settings 
+3. Cliquer sur le bouton settings    
 Configuration ROM-PATH qui indique le chemin vers le dossier de vos roms (un doute à vérifier). Cliquer sur le bouton ADD.
-Une fois fait cliquez sur Set default.
-<a href="http://www.zimagez.com/zimage/settings10.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/settings10.png" alt="Visionner l'image" /></a>
+Une fois fait cliquez sur Set default.    
+<a href="http://www.zimagez.com/zimage/settings10.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/settings10.png" alt="Visionner l'image" /></a>   
 
-4.Cliquer sur le bouton scanner, Décocher samples, chd, et choisir Merged Set, fermer la fenêtre en cliquant sur le croix en haut à droite.
-<a href="http://www.zimagez.com/zimage/scanner8.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/scanner8.png" alt="Visionner l'image" /></a>
+4.Cliquer sur le bouton scanner, Décocher samples, chd, et choisir Merged Set, fermer la fenêtre en cliquant sur le croix en haut à droite.     
+<a href="http://www.zimagez.com/zimage/scanner8.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/scanner8.png" alt="Visionner l'image" /></a>   
 
 5. Cliquer sur Rebuild 
 Indiquer la source de vos roms. Vérifier la destination. Choisir Merged Set, décocher remove match source.
-Cliquer sur le bouton Rebuid.
-<a href="http://www.zimagez.com/zimage/rebuilder.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/rebuilder.png" alt="Visionner l'image" /></a>
-Patientez ça peut être long.
+Cliquer sur le bouton Rebuid.   
+<a href="http://www.zimagez.com/zimage/rebuilder.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/rebuilder.png" alt="Visionner l'image" /></a>   
+Patientez ça peut être long.  
 
-Note : déplacer `https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/FBA_libretro_NEOGEO_only.da`t dans le dossier `/recalbox/share_int/roms/neogeo/date file/FBA_libretro_NEOGEO_only.dat`
-et ajouter celle de mame2003 neogeo.
+Note : déplacer `https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/FBA_libretro_NEOGEO_only.dat` dans le dossier `/recalbox/share_int/roms/neogeo/date file/FBA_libretro_NEOGEO_only.dat`
+et ajouter celle de mame2003 neogeo.   
