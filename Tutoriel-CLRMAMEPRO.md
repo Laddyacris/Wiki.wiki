@@ -32,19 +32,15 @@ Info : le fichier zip est une version portable.
 Il existe des jeux de "2 formats" différents que l'on appelle rom parente et rom clone.
 Un rom clone a besoin de la rom parent pour fonctionner.
 
-Exemple : Jeu <a href="http://www.mamedb.com/list.php?fuzzy_name=metal+slug">metal slug 4</a>
-```Metal Slug 4 (NGH-2630)  (clone of: mslug4) 	 	mslug4h.zip	 	
-Metal Slug 4 (NGM-2630)  	                        mslug4.zip```
+Exemple : Jeu <a href="http://www.mamedb.com/list.php?fuzzy_name=metal+slug">metal slug 4</a>   
+```
+Metal Slug 4 (NGH-2630)  (clone of: mslug4) 	 	mslug4h.zip 	
+Metal Slug 4 (NGM-2630)  	                        mslug4.zip
+```
 
 
 mslug4.zip est la rom parente, mslug4h.zip est une rom clone. La rom clone  est dépendante de celle.ci.
 Les  noms de roms clones sont généralement suivie d'une lettre pour les différencier du nom de la rom parente.
-
-
-###Configuration CLRMAMEPRO
-
-<a href="http://www.zimagez.com/zimage/clrmamepro.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/clrmamepro.png" alt="Visionner l'image" /></a>
-
 
 ### Différence entre Non-Merged set , Split Set, Merged-Set
 
@@ -53,10 +49,9 @@ Split Set :
 Merged-Set : 
 
 
+###Configuration CLRMAMEPRO
 
-
-## Romset Merged : définition
-Utilisation de la fonction Rebuild
+<a href="http://www.zimagez.com/zimage/clrmamepro.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/clrmamepro.png" alt="Visionner l'image" /></a>
 
 1. Création du profil.
 Chargeur la fichier dat en cliquant sur le bouton Add DatFile   
@@ -72,10 +67,13 @@ Configuration ROM-PATH qui indique le chemin vers le dossier de vos roms (un dou
 Une fois fait cliquez sur Set default.    
 <a href="http://www.zimagez.com/zimage/settings10.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/settings10.png" alt="Visionner l'image" /></a>   
 
-4.Cliquer sur le bouton scanner, Décocher samples, chd, et choisir Merged Set, fermer la fenêtre en cliquant sur le croix en haut à droite.     
+
+## Utilisation de la fonction Rebuild pour créer votre romset merged.  
+
+1.Cliquer sur le bouton scanner, Décocher samples, chd, et choisir Merged Set, fermer la fenêtre en cliquant sur le croix en haut à droite.     
 <a href="http://www.zimagez.com/zimage/scanner8.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/scanner8.png" alt="Visionner l'image" /></a>   
 
-5. Cliquer sur Rebuild 
+2. Cliquer sur Rebuild 
 Indiquer la source de vos roms. Vérifier la destination. Choisir Merged Set, décocher remove match source.
 Cliquer sur le bouton Rebuid.   
 <a href="http://www.zimagez.com/zimage/rebuilder.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/rebuilder.png" alt="Visionner l'image" /></a>   
