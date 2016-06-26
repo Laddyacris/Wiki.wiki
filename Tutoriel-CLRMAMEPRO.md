@@ -44,9 +44,9 @@ Les  noms de roms clones sont généralement suivie d'une lettre pour les diffé
 
 ### Différence entre Non-Merged set , Split Set, Merged-Set
 
-Non-Merget set :    
-Split Set :    
-Merged-Set : 
+- Non-merged sets : Chaque jeu représente une archive comprenant toutes les roms requises par l'émulateur.
+- Split-merged sets : Chaque jeu représente une archive, les jeux parents gardent les roms parentes, les clones gardent seulement leurs roms différentes de leur jeu parent.
+- Merged sets : Seuls les jeux parents représentent une archive, les archives des jeux clones disparaissent et leurs roms sont fusionnées avec leurs parents respectifs
 
 
 ###Configuration CLRMAMEPRO
