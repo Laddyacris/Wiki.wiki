@@ -68,11 +68,11 @@ Une fois fait cliquez sur Set default.
 
 ###Fonction Scanner : Vérification de votre romset.
 
-###Fonction Merge
+###Fonction Merge : céer votre romset merged (parent-only)
 
 Exemple avec Mslug3
 
-###Fonction Rebuild pour créer votre romset merged.  
+###Fonction Rebuild 
 
 1. Cliquer sur le bouton scanner, Décocher samples, chd, et choisir Merged Set, fermer la fenêtre en cliquant sur le croix en haut à droite.     
 <a href="http://www.zimagez.com/zimage/scanner8.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/scanner8.png" alt="Visionner l'image" /></a>   
