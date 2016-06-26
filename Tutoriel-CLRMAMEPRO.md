@@ -1,9 +1,10 @@
 L'idée créer des tutos clrmamepro en quelques clics :   
   
 - Introduction rom parent, clone.
-- vérifier son romset
-- Mise à jour de son romset
-- Merged (Fusionner son romset)
+- Installer et Configuration CLRMamePro
+- Vérifier son romset : scanner
+- Mise à jour de son romset : rebuild
+- Merged (Fusionner son romset) : Merge
 - Séparer son romset en fonction d'un système (neogeo)
 - Créer un fichier dat, une gamelist.
 
