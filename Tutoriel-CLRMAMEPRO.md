@@ -55,7 +55,7 @@ Les  noms de roms clones sont généralement suivie d'une lettre pour les diffé
 <a href="http://www.zimagez.com/zimage/clrmamepro.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/clrmamepro.png" alt="Visionner l'image" /></a>
 
 1. Création du profil.   
-Chargeur la fichier dat en cliquant sur le bouton Add DatFile      
+Charger le fichier dat en cliquant sur le bouton Add DatFile      
 <a href="http://www.zimagez.com/zimage/adddatfile.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/adddatfile.png" alt="Visionner l'image" /></a>          
    
 2. Exemple fichier mame0.780.dat pour mame2003, choisir votre fichier dat.   
