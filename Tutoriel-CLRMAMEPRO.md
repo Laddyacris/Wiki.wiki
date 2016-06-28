@@ -71,7 +71,7 @@ Une fois fait cliquez sur Set default.
 
 Exemple avec Mslug3
 
-###Fonction Rebuild : créer votre romset merged (parent-only)
+###Fonction Rebuild : créer votre romset merged.
 
 Exemple avec Mslug3
 
