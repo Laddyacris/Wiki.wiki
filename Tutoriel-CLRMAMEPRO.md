@@ -12,24 +12,27 @@ L'idée créer des tutos clrmamepro en quelques clics :
 
 | Version | Emulateur | Core | Dat Files | Path | Bios | Compatibility list |
 | :--------------: | :--------------: | :--------------: |:--------------: |:--------------: |:--------------: |:--------------: |
+| 4.0.0 | Libretro | imame4all | [mame 0.37b5](https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/mame/clrmamepro/imame4all/imame4all.dat) | /recalbox/share/roms/mame | neogeo.zip | 
 | 4.0.0 | Libretro | Mame2003 | [mame 0.78 dat](https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/mame/clrmamepro/mame2003/mame2003.dat) | /recalbox/share/roms/mame| neogeo.zip |
 | 4.0.0 | Libretro | Fba 0.2.9.37| [mame 0.167 dat](https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/fba_0.2.97.37.dat) | /recalbox/share/roms/fba_libretro |neogeo.zip|
 | 4.0.0 | Libretro | FBA 0.2.97.37 neogeo | [mame 0.167 dat](https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/FBA_libretro_NEOGEO_only.dat) | /recalbox/share/roms/neogeo |neogeo.zip|
 | 4.0.0 | Libretro | mame2003 neogeo | mame 0.78 dat | /recalbox/share/roms/neogeo|neogeo.zip|
-| 4.1.0 | Libretro | FBA 0.2.97.38 |mame 0.173 dat | /recalbox/share/roms/fba_libretro|neogeo.zip |   
+| 4.0.0 | Standalone | piFBA | [mame 0.114 dat](https://raw.githubusercontent.com/digitalLumberjack/recalbox-os/master/wiki/dat/fba_029671_od_release_10_working_roms.dat) | /recalbox/share/roms/neogeo|neogeo.zip|
+| 4.1.0 | Libretro | FBA 0.2.97.38 | [mame 0.173 dat](https://github.com/libretro/libretro-fba/blob/master/dats/FB%20Alpha%20v0.2.97.38%20(ClrMame%20Pro%20XML).dat.zip) | /recalbox/share/roms/fba_libretro|neogeo.zip |   
 
 
 /!\ Une rom arcade au format zip ne doit jamais être décompressé ou renommé. /!\     
 Note : D'autres fichiers DATs sont disponible sur ce [site progretto-SNAPS Dats](http://www.progettosnaps.net/dats/) .
     
 ###ClrmamePro : Installation
-1. Télécharger ClrmamePro pour <a href="http://mamedev.emulab.it/clrmamepro/#downloads">windows</a> ou pour <a href="http://www.emulab.it/">MacOS</a>, utiliser Wine sur linux.
-Info : le fichier zip est une version portable.
+1. Télécharger ClrmamePro pour <a href="http://mamedev.emulab.it/clrmamepro/#downloads">windows</a> ou pour <a href="http://www.emulab.it/">MacOS</a>, utiliser Wine sur linux.   
+Info : le fichier zip est une version portable.   
 2. Installer le.
 3. Récupérer le fichier dat de l’émulateur arcade souhaité.
-4. Exécuter clrmamepro via un clic droit sur l’icône et choisir exécuter en tant qu'administrateur.
-/!\Astuce : Sous Windows, rendez vous sur l'éxecutable cmpro64.exe ou cmpro32.exe , puis clic droit , choisir propriétés et aller dans l'onglet compatibilité puis cocher la case Executer en tant qu'administrateur. Valider par Ok. Le programme s'executera toujours en administrateur maintenant.
-
+4. Exécuter clrmamepro via un clic droit sur l’icône et choisir exécuter en tant qu'administrateur.   
+    
+/!\Astuce : Sous Windows, rendez vous sur l'éxecutable cmpro64.exe ou cmpro32.exe , puis clic droit , choisir propriétés et aller dans l'onglet compatibilité puis cocher la case Exécuter en tant qu'administrateur. Valider par Ok. Le programme s’exécutera toujours en administrateur maintenant.
+    
 ##Roms parentes et roms clone.
 Il existe des jeux de "2 formats" différents que l'on appelle rom parente et rom clone.
 Un rom clone a besoin de la rom parent pour fonctionner.
@@ -68,9 +71,12 @@ Configuration ROM-PATH qui indique le chemin vers le dossier de vos roms (un dou
 Une fois fait cliquez sur Set default.    
 <a href="http://www.zimagez.com/zimage/settings10.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/settings10.png" alt="Visionner l'image" /></a>   
 
-###Fonction Scanner : Vérification de votre romset.
-
-Exemple avec Mslug3
+###Fonction Scanner : Vérification de votre romset.   
+    
+1. Cliquer sur le bouton Scanner  
+2. Choisir l'option correspondant à votre romset non merged, split-merge, merged.
+3. Cliquer sur New Scanner.   
+    
 
 ###Fonction Rebuild : créer votre romset merged.
 
@@ -85,5 +91,7 @@ Cliquer sur le bouton Rebuid.
 <a href="http://www.zimagez.com/zimage/rebuilder.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/rebuilder.png" alt="Visionner l'image" /></a>   
 Patientez ça peut être long.  
 
-Note : déplacer `https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/FBA_libretro_NEOGEO_only.dat` dans le dossier `/recalbox/share_int/roms/neogeo/date file/FBA_libretro_NEOGEO_only.dat`
+Note :    
+déplacer `https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/FBA_libretro_NEOGEO_only.dat`   
+dans le dossier `/recalbox/share_int/roms/neogeo/date file/FBA_libretro_NEOGEO_only.dat`
 et ajouter celle de mame2003 neogeo.   
