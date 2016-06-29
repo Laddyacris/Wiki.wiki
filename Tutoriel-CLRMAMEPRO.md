@@ -10,16 +10,17 @@ L'idée créer des tutos clrmamepro en quelques clics :
 
 #####Tableau des versions disponibles sur Recalbox manque la version de RPI j'ai pas parlé de imame4all et piFBA.  
 
-| Version| Emulateur | Core | Dat Files | Path | Bios | Compatibility list |
+| Version | Emulateur | Core | Dat Files | Path | Bios | Compatibility list |
 | :--------------: | :--------------: | :--------------: |:--------------: |:--------------: |:--------------: |:--------------: |
-| 4.0.0 | Libretro | Mame2003 | mame 0.78 dat | /recalbox/share/roms/mame| neogeo.zip |
-| 4.0.0 | Libretro | Fba 0.2.9.37| mame 0.167 dat | /recalbox/share/roms/fba_libretro |neogeo.zip|
-| 4.0.0 | Libretro | FBA 0.2.97.37 neogeo | mame 0.167 dat | /recalbox/share/roms/neogeo |neogeo.zip|
+| 4.0.0 | Libretro | Mame2003 | [mame 0.78 dat](https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/mame/clrmamepro/mame2003/mame2003.dat) | /recalbox/share/roms/mame| neogeo.zip |
+| 4.0.0 | Libretro | Fba 0.2.9.37| [mame 0.167 dat](https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/fba_0.2.97.37.dat) | /recalbox/share/roms/fba_libretro |neogeo.zip|
+| 4.0.0 | Libretro | FBA 0.2.97.37 neogeo | [mame 0.167 dat](https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/FBA_libretro_NEOGEO_only.dat) | /recalbox/share/roms/neogeo |neogeo.zip|
 | 4.0.0 | Libretro | mame2003 neogeo | mame 0.78 dat | /recalbox/share/roms/neogeo|neogeo.zip|
 | 4.1.0 | Libretro | FBA 0.2.97.38 |mame 0.173 dat | /recalbox/share/roms/fba_libretro|neogeo.zip |   
 
 
 /!\ Une rom arcade au format zip ne doit jamais être décompressé ou renommé. /!\     
+Note : D'autres fichiers DATs sont disponible sur ce [site progretto-SNAPS Dats](http://www.progettosnaps.net/dats/) .
     
 ###ClrmamePro : Installation
 1. Télécharger ClrmamePro pour <a href="http://mamedev.emulab.it/clrmamepro/#downloads">windows</a> ou pour <a href="http://www.emulab.it/">MacOS</a>, utiliser Wine sur linux.
