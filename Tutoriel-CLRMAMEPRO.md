@@ -78,6 +78,9 @@ Une fois fait cliquez sur Set default.
 3. Cliquer sur New Scanner.   
     
 
+<a href="http://www.zimagez.com/zimage/scanner9.php" target="_blank" title="scanner"><img src="http://www.zimagez.com/miniature/scanner9.png" alt="scanner" /></a>   
+   
+
 ###Fonction Rebuild : créer votre romset.
 
 Exemple avec Mslug3 - à faire   
@@ -90,7 +93,7 @@ En admettant que vous ayez récupérer un romset non-merged c'est à dire qu'il 
 2. Cliquer sur Rebuild    
 Indiquer la source de vos roms. Vérifier la destination. Choisir Merged Set, décocher remove match source.
 Cliquer sur le bouton Rebuid.   
-<a href="http://www.zimagez.com/zimage/rebuilder.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/rebuilder.png" alt="Visionner l'image" /></a>   
+<a href="http://www.zimagez.com/zimage/rebuilder0.php" target="_blank" title="rebuild"><img src="http://www.zimagez.com/miniature/rebuilder0.png" alt="rebuild" /></a>   
 Patientez ça peut être long.  
 
 Note :    
