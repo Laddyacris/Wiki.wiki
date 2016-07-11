@@ -88,10 +88,10 @@ Exemple avec Mslug3 - à faire
 En admettant que vous ayez récupérer un romset non-merged c'est à dire qu'il contient les roms parents avec les roms clones.
 
 1. Cliquer sur le bouton scanner, Décocher samples, chd, et choisir Non-Merged Set, fermer la fenêtre en cliquant sur le croix en haut à droite.     
-<a href="http://www.zimagez.com/zimage/scanner8.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/scanner8.png" alt="Visionner l'image" /></a>   
+<a href="http://www.zimagez.com/zimage/scanner9.php" target="_blank" title="scanner"><img src="http://www.zimagez.com/miniature/scanner9.png" alt="scanner" /></a> 
 
 2. Cliquer sur Rebuild    
-Indiquer la source de vos roms. Vérifier la destination. Choisir Merged Set, décocher remove match source.
+Indiquer la source de vos roms. Vérifier la destination. Choisir Non-Merged Set, décocher remove match source.
 Cliquer sur le bouton Rebuid.   
 <a href="http://www.zimagez.com/zimage/rebuilder0.php" target="_blank" title="rebuild"><img src="http://www.zimagez.com/miniature/rebuilder0.png" alt="rebuild" /></a>   
 Patientez ça peut être long.  
