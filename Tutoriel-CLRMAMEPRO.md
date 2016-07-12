@@ -1,10 +1,10 @@
 L'idée créer des tutos clrmamepro en quelques clics :   
   
 - Introduction rom parent, clone.
+- Les bios en arcade
 - Installer et Configuration CLRMamePro
 - Vérifier son romset : scanner
 - Mise à jour de son romset : rebuild
-- Merged (Fusionner son romset) : rebuild
 - Séparer son romset en fonction d'un système (neogeo)
 - Créer un fichier dat, une gamelist.
 
@@ -12,17 +12,49 @@ L'idée créer des tutos clrmamepro en quelques clics :
 
 | Version | Emulateur | Core | Dat Files | Path | Bios | Compatibility list |
 | :--------------: | :--------------: | :--------------: |:--------------: |:--------------: |:--------------: |:--------------: |
-| 4.0.0 | Libretro | imame4all | [mame 0.37b5](https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/mame/clrmamepro/imame4all/imame4all.dat) | /recalbox/share/roms/mame | neogeo.zip | 
-| 4.0.0 | Libretro | Mame2003 | [mame 0.78 dat](https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/mame/clrmamepro/mame2003/mame2003.dat) | /recalbox/share/roms/mame| neogeo.zip |
-| 4.0.0 | Libretro | Fba 0.2.9.37| [mame 0.167 dat](https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/fba_0.2.97.37.dat) | /recalbox/share/roms/fba_libretro |neogeo.zip|
+| 4.0.0 | Libretro | imame4all | [mame 0.37b5](https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/mame/clrmamepro/imame4all/imame4all.dat) | /recalbox/share/roms/mame | [Liste](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO/_edit#les-bios-en-arcade-) | 
+| 4.0.0 | Libretro | Mame2003 | [mame 0.78 dat](https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/mame/clrmamepro/mame2003/mame2003.dat) | /recalbox/share/roms/mame| [Liste](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO/_edit#les-bios-en-arcade-) |
+| 4.0.0 | Libretro | Fba 0.2.9.37| [mame 0.167 dat](https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/fba_0.2.97.37.dat) | /recalbox/share/roms/fba_libretro |[Liste](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO/_edit#les-bios-en-arcade-)|
 | 4.0.0 | Libretro | FBA 0.2.97.37 neogeo | [mame 0.167 dat](https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/FBA_libretro_NEOGEO_only.dat) | /recalbox/share/roms/neogeo |neogeo.zip|
 | 4.0.0 | Libretro | mame2003 neogeo | mame 0.78 dat | /recalbox/share/roms/neogeo|neogeo.zip|
-| 4.0.0 | Standalone | piFBA | [mame 0.114 dat](https://raw.githubusercontent.com/digitalLumberjack/recalbox-os/master/wiki/dat/fba_029671_od_release_10_working_roms.dat) | /recalbox/share/roms/neogeo|neogeo.zip|
-| 4.1.0 | Libretro | FBA 0.2.97.38 | [mame 0.173 dat](https://github.com/libretro/libretro-fba/blob/master/dats/FB%20Alpha%20v0.2.97.38%20(ClrMame%20Pro%20XML).dat.zip) | /recalbox/share/roms/fba_libretro|neogeo.zip |   
+| 4.0.0 | Standalone | piFBA | [mame 0.114 dat](https://raw.githubusercontent.com/digitalLumberjack/recalbox-os/master/wiki/dat/fba_029671_od_release_10_working_roms.dat) | /recalbox/share/roms/neogeo|[Liste](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO/_edit#les-bios-en-arcade-)|
+| 4.1.0 | Libretro | FBA 0.2.97.38 | [mame 0.173 dat](https://github.com/libretro/libretro-fba/blob/master/dats/FB%20Alpha%20v0.2.97.38%20(ClrMame%20Pro%20XML).dat.zip) | /recalbox/share/roms/fba_libretro|[Liste](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO/_edit#les-bios-en-arcade-) |   
 
 
 /!\ Une rom arcade au format zip ne doit jamais être décompressé ou renommé. /!\     
-Note : D'autres fichiers DATs sont disponible sur ce [site progretto-SNAPS Dats](http://www.progettosnaps.net/dats/) .
+Note : D'autres fichiers DATs sont disponible sur ce [site progretto-SNAPS Dats](http://www.progettosnaps.net/dats/) .   
+
+###Les bios en arcade :    
+Si vous avez récupérer votre romset, les bios pour certains éditeurs de jeux sont disponibles dans celui-ci.
+Voici la liste des bios présents dans votre romset qui sont nécessaire au fonctionnement de certaines roms.
+
+| Nom| Editeurs |  Nom bios|
+| :--------------: | :--------------: | :--------------: |
+|Acclaim PSX       |  	Acclaim  	|acpsx.zip	|
+|Arcadia System BIOS  |	Arcadia Systems | 	ar_bios.zip	|
+|Atari PSX  	| 	Atari  |	atpsx	.zip|
+|Atlus PSX  	| 	Atlus  	|atluspsx.zip	|
+|Baby Phoenix/GV System  	|  	Konami  	|konamigx.zip |	
+|Crystal System BIOS  	|  	BrezzaSoft  	|crysbios.zip|	
+|DECO Cassette System  	|  	Data East Corporation | 	decocass.zip|	
+| Hyper NeoGeo 64 Bios  	|   	SNK  	| hng64.zip	| 
+| Max-A-Flex  	|  	Exidy |  	maxaflex.zip	| 
+| Mega Play BIOS  	|	Sega  	|megaplay.zip| 
+| Mega-Tech  	|  	Sega  	|megatech.zip	| 
+| Multi Amenity Cassette System BIOS  	|  	I'Max |  	macsbios.zip	| 
+| Neo-Geo  	|   	SNK  	| neogeo	| 
+| Nintendo Super System BIOS  	|  	Nintendo  	| nss.zip	| 
+| PGM (Polygame Master) System BIOS  	|  	IGS  | 	pgm.zip	| 
+| PlayChoice-10 BIOS  	|  	Nintendo of America  	| playch10.zip	| 
+| PS Arcade 95  	| 	Eighting / Raizing  	| psarc95.zip| 
+| ST-V Bios  	|   	Sega  	| stvbios	| 
+| Super Kaneko Nova System BIOS  	|   	Kaneko  	| skns.zip	| 
+| System GX  	|  	Konami  	| konamigx.zip| 
+| Taito FX1  	|   	Taito  	| taitofx1.zip	| 
+| Taito GNET  	|   	Taito  	| taitogn.zip	| 
+| TPS  	|  	Tecmo  	|tps.zip	
+| ZN1  	|   	Capcom  	| cpzn1.zip	| 
+|  ZN2  	|   	Capcom  	| cpzn2.zip	| 
     
 ###ClrmamePro : Installation
 1. Télécharger ClrmamePro pour <a href="http://mamedev.emulab.it/clrmamepro/#downloads">windows</a> ou pour <a href="http://www.emulab.it/">MacOS</a>, utiliser Wine sur linux.   
