@@ -54,7 +54,9 @@ Voici la liste des bios présents dans votre romset qui sont nécessaire au fonc
 | Taito GNET  	|   	Taito  	| taitogn.zip	| 
 | TPS  	|  	Tecmo  	|tps.zip	
 | ZN1  	|   	Capcom  	| cpzn1.zip	| 
-|  ZN2  	|   	Capcom  	| cpzn2.zip	| 
+|  ZN2  	|   	Capcom  	| cpzn2.zip	|    
+   
+Source : [mamedb.com](http://www.mamedb.com/category/BIOS?start=20)
     
 ###ClrmamePro : Installation
 1. Télécharger ClrmamePro pour <a href="http://mamedev.emulab.it/clrmamepro/#downloads">windows</a> ou pour <a href="http://www.emulab.it/">MacOS</a>, utiliser Wine sur linux.   
