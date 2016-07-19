@@ -87,6 +87,14 @@ Les  noms de roms clones sont généralement suivie d'une lettre pour les diffé
 - Split-merged sets : Chaque jeu représente une archive, les jeux parents gardent les roms parentes, les clones gardent seulement leurs roms différentes de leur jeu parent.
 - Merged sets : Seuls les jeux parents représentent une archive, les archives des jeux clones disparaissent et leurs roms sont fusionnées avec leurs parents respectifs
 
+| Mode| Non-Merged |  Split-Merged| Merged |
+| :--------------: | :--------------: | :--------------: |:--------------: |
+|parent      |  	|||
+|clone 1 |	 | 	| |
+|clone 2 	| 	  |	||   
+   
+Source [tuto Clrmamepro en fr détaillé](http://clrmamepro.free.fr/merger.php)
+
 
 ###Configuration CLRMAMEPRO
 
