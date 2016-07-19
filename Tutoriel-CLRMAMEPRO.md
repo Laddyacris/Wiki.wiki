@@ -32,7 +32,7 @@ Voici la liste des bios présents dans votre romset qui sont nécessaire au fonc
 | :--------------: | :--------------: | :--------------: |
 |Acclaim PSX       |  	Acclaim  	|acpsx.zip	|
 |Arcadia System BIOS  |	Arcadia Systems | 	ar_bios.zip	|
-|Atari PSX  	| 	Atari  |	atpsx	.zip|
+|Atari PSX  	| 	Atari  |	atpsx.zip|
 |Atlus PSX  	| 	Atlus  	|atluspsx.zip	|
 |Baby Phoenix/GV System  	|  	Konami  	|konamigx.zip |	
 |Crystal System BIOS  	|  	BrezzaSoft  	|crysbios.zip|	
@@ -42,21 +42,22 @@ Voici la liste des bios présents dans votre romset qui sont nécessaire au fonc
 | Mega Play BIOS  	|	Sega  	|megaplay.zip| 
 | Mega-Tech  	|  	Sega  	|megatech.zip	| 
 | Multi Amenity Cassette System BIOS  	|  	I'Max |  	macsbios.zip	| 
-| Neo-Geo  	|   	SNK  	| neogeo	| 
+| Neo-Geo  	|   	SNK  	| **neogeo.zip**	| 
 | Nintendo Super System BIOS  	|  	Nintendo  	| nss.zip	| 
-| PGM (Polygame Master) System BIOS  	|  	IGS  | 	pgm.zip	| 
-| PlayChoice-10 BIOS  	|  	Nintendo of America  	| playch10.zip	| 
+| PGM (Polygame Master) System BIOS  	|  	IGS  | 	**pgm.zip**	| 
+| PlayChoice-10 BIOS  	|  	Nintendo of America  	| **playch10.zip**| 
 | PS Arcade 95  	| 	Eighting / Raizing  	| psarc95.zip| 
 | ST-V Bios  	|   	Sega  	| stvbios	| 
-| Super Kaneko Nova System BIOS  	|   	Kaneko  	| skns.zip	| 
-| System GX  	|  	Konami  	| konamigx.zip| 
+| Super Kaneko Nova System BIOS  	|   	Kaneko  	| **skns.zip**| 
+| System GX  	|  	Konami  	| **konamigx.zip**| 
 | Taito FX1  	|   	Taito  	| taitofx1.zip	| 
 | Taito GNET  	|   	Taito  	| taitogn.zip	| 
 | TPS  	|  	Tecmo  	|tps.zip	
 | ZN1  	|   	Capcom  	| cpzn1.zip	| 
 |  ZN2  	|   	Capcom  	| cpzn2.zip	|    
    
-Source : [mamedb.com](http://www.mamedb.com/category/BIOS?start=20)
+Source : [mamedb.com](http://www.mamedb.com/category/BIOS?start=20)   
+**en gras : les bios obligatoires à avoir**   
     
 ###ClrmamePro : Installation
 1. Télécharger ClrmamePro pour <a href="http://mamedev.emulab.it/clrmamepro/#downloads">windows</a> ou pour <a href="http://www.emulab.it/">MacOS</a>, utiliser Wine sur linux.   
