@@ -112,13 +112,20 @@ Charger le fichier dat en cliquant sur le bouton **Add DatFile**
    
 2. Exemple fichier mame0.780.dat pour mame2003, choisir votre fichier dat.   
 <a href="http://www.zimagez.com/zimage/datfiles.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/datfiles.png" alt="Visionner l'image" /></a>    
-Cliquer sur le bouton **Load/update**.Puis cliquer sur le bouton **default**, patientez pendant le scan, et une fenêtre s'ouvre cliquer sur OK ALL pour le laisser poursuivre.
+Cliquer sur le bouton **Load/update**.   
+Puis cliquer sur le bouton **default**, patientez pendant le scan, et une fenêtre s'ouvre cliquer sur OK ALL pour le laisser poursuivre.
+
+Mettre capture d'écran
 
 3. Cliquer sur le bouton settings    
-Configuration **ROM-PATH** qui indique le chemin vers le dossier de vos roms.   
+Configuration **ROM-PATH** qui indique le chemin vers la source de vos roms.   
 Cliquer sur le bouton **ADD**.
 Une fois fait cliquez sur **Set default**.    
 <a href="http://www.zimagez.com/zimage/settings10.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/settings10.png" alt="Visionner l'image" /></a>   
+
+Configuration de ADD-PATH qui indique la dossier de destination de vos roms. (un doute à verifier)  
+
+Mettre capture d'écran   
 
 ###Fonction Scanner : Vérification de votre romset.   
     
@@ -142,7 +149,8 @@ En admettant que vous ayez récupérer un romset non-merged c'est à dire qu'il 
 <a href="http://www.zimagez.com/zimage/scanner9.php" target="_blank" title="scanner"><img src="http://www.zimagez.com/miniature/scanner9.png" alt="scanner" /></a> 
 
 2. Cliquer sur Rebuild    
-Indiquer la source de vos roms. Vérifier la destination. Choisir Non-Merged Set, décocher remove match source.
+Indiquer la source de vos roms. 
+Vérifier la destination. Choisir Non-Merged Set, décocher remove match source.
 Cliquer sur le bouton Rebuid.   
 <a href="http://www.zimagez.com/zimage/rebuilder0.php" target="_blank" title="rebuild"><img src="http://www.zimagez.com/miniature/rebuilder0.png" alt="rebuild" /></a>   
 Patientez ça peut être long.  
