@@ -175,3 +175,11 @@ Note :
 déplacer `https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/FBA_libretro_NEOGEO_only.dat`   
 dans le dossier `/recalbox/share_int/roms/neogeo/date file/FBA_libretro_NEOGEO_only.dat`
 et ajouter celle de mame2003 neogeo.   
+
+
+Remerciements : 
+Source :    
+Consulter :    
+ 
+Prochain tuto : romlister...  
+
