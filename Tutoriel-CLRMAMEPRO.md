@@ -107,16 +107,17 @@ Source [tuto Clrmamepro en fr détaillé](http://clrmamepro.free.fr/merger.php)
 <a href="http://www.zimagez.com/zimage/clrmamepro.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/clrmamepro.png" alt="Visionner l'image" /></a>
 
 1. Création du profil.   
-Charger le fichier dat en cliquant sur le bouton Add DatFile      
+Charger le fichier dat en cliquant sur le bouton **Add DatFile**      
 <a href="http://www.zimagez.com/zimage/adddatfile.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/adddatfile.png" alt="Visionner l'image" /></a>          
    
 2. Exemple fichier mame0.780.dat pour mame2003, choisir votre fichier dat.   
 <a href="http://www.zimagez.com/zimage/datfiles.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/datfiles.png" alt="Visionner l'image" /></a>    
-Cliquer sur le bouton Load/update.   
+Cliquer sur le bouton **Load/update**.Puis cliquer sur le bouton **default**, patientez pendant le scan, et une fenêtre s'ouvre cliquer sur OK ALL pour le laisser poursuivre.
 
 3. Cliquer sur le bouton settings    
-Configuration ROM-PATH qui indique le chemin vers le dossier de vos roms (un doute à vérifier). Cliquer sur le bouton ADD.
-Une fois fait cliquez sur Set default.    
+Configuration **ROM-PATH** qui indique le chemin vers le dossier de vos roms.   
+Cliquer sur le bouton **ADD**.
+Une fois fait cliquez sur **Set default**.    
 <a href="http://www.zimagez.com/zimage/settings10.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/settings10.png" alt="Visionner l'image" /></a>   
 
 ###Fonction Scanner : Vérification de votre romset.   
