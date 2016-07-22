@@ -1,4 +1,5 @@
-L'idée créer des tutos clrmamepro en quelques clics :   
+L'idée créer des tutos clrmamepro en quelques clics :  
+/!\ Tutoriel en cours de rédaction.
   
 - Introduction rom parent, clone.
 - Les bios en arcade
@@ -6,7 +7,7 @@ L'idée créer des tutos clrmamepro en quelques clics :
 - Vérifier son romset : scanner
 - Mise à jour de son romset : rebuild
 - Séparer son romset en fonction d'un système (neogeo)
-- Créer un fichier dat, une gamelist.
+- Créer un fichier dat.
 
 #####Tableau des versions disponibles sur Recalbox manque la version de RPI j'ai pas parlé de imame4all et piFBA.  
 
@@ -58,15 +59,19 @@ Voici la liste des bios présents dans votre romset qui sont nécessaire au fonc
    
 Source : [mamedb.com](http://www.mamedb.com/category/BIOS?start=20)   
 **en gras : les bios obligatoires à avoir**   
+   
+###ClrmamePro :   
+C'est un logiciel qui vous permet de vérifier, reconstruire vos romsets arcade en fonction d'un fichier  d'information au format xml ou dat.   
+   
     
 ###ClrmamePro : Installation
-1. Télécharger ClrmamePro pour <a href="http://mamedev.emulab.it/clrmamepro/#downloads">windows</a> ou pour <a href="http://www.emulab.it/">MacOS</a>, utiliser Wine sur linux.   
+1. Télécharger ClrmamePro pour <a href="http://mamedev.emulab.it/clrmamepro/#downloads">windows</a> ou pour <a href="http://www.emulab.it/">MacOS</a>, utiliser [Wine](https://doc.ubuntu-fr.org/wine).   
 Info : le fichier zip est une version portable.   
 2. Installer le.
 3. Récupérer le fichier dat de l’émulateur arcade souhaité.
 4. Exécuter clrmamepro via un clic droit sur l’icône et choisir exécuter en tant qu'administrateur.   
     
-/!\Astuce : Sous Windows, rendez vous sur l'éxecutable cmpro64.exe ou cmpro32.exe , puis clic droit , choisir propriétés et aller dans l'onglet compatibilité puis cocher la case Exécuter en tant qu'administrateur. Valider par Ok. Le programme s’exécutera toujours en administrateur maintenant.
+/!\Astuce : Sous Windows, rendez vous sur l’exécutable cmpro64.exe ou cmpro32.exe , puis clic droit , choisir propriétés et aller dans l'onglet compatibilité puis cocher la case Exécuter en tant qu'administrateur. Valider par Ok. Le programme s’exécutera toujours en administrateur maintenant.
     
 ##Roms parentes et roms clone.
 Il existe des jeux de "2 formats" différents que l'on appelle rom parente et rom clone.
@@ -93,7 +98,7 @@ Les  noms de roms clones sont généralement suivie d'une lettre pour les diffé
 |parent      |  	|||
 |clone 1 |	 | 	| |
 |clone 2 	| 	  |	||   
-   
+* Tableau à compléter.   
 Source [tuto Clrmamepro en fr détaillé](http://clrmamepro.free.fr/merger.php)
 
 
@@ -125,6 +130,8 @@ Une fois fait cliquez sur Set default.
    
 
 ###Fonction Rebuild : créer votre romset.
+   
+Conseil : travailler toujours sur un copie de votre romset avant d'utiliser ce logiciel.   
 
 Exemple avec Mslug3 - à faire   
    
@@ -138,6 +145,21 @@ Indiquer la source de vos roms. Vérifier la destination. Choisir Non-Merged Set
 Cliquer sur le bouton Rebuid.   
 <a href="http://www.zimagez.com/zimage/rebuilder0.php" target="_blank" title="rebuild"><img src="http://www.zimagez.com/miniature/rebuilder0.png" alt="rebuild" /></a>   
 Patientez ça peut être long.  
+   
+### Séparer un romset en fonction de son système (bios) 
+   
+Dans recalboxOS, nous avons séparé les roms arcade en 3 groupes : mame, fba_libretro et neogeo.  
+Attention pour neogeo par défaut, l'émulateur utilisé est fba_libretro, si vous souhaitez utiliser mame 2003 il vous faudra modifier l'émulateur utilisé par défaut du système.  
+Menu Emulationstation (bouton start) puis options jeux > Avanced > neogeo > modifier les options souhaitées.   
+Pour séparer les roms neogeo contenu dans votre romset mame ou fba_libretro, il suffit de lancer "scanner" puis de cliquer sur le bouton **Systems**.
+Dans la colone description trouver neogeo puis cliquer sur la colonne **Assigned SysDefPath** et attribuer un chemin vers un dossier (ex:mame_neogeo) puis cliquer sur le bouton **Move Sets**.   
+Vérifier votre dossier.   
+ 
+### Créer votre fichier dat : 
+
+Vous avez vérifier votre romset avec clrmamepro via la fonction Scanner.
+Pour créer un fichier dat personnalisé vous pouvez utiliser le fonction **dir2dat** disponible dans le **Profil**.   
+Exemple : mame0.78_parent_only.dat, mame0.78_neogeo_only.dat   
 
 Note :    
 déplacer `https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/FBA_libretro_NEOGEO_only.dat`   
