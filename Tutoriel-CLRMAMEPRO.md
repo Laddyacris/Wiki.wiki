@@ -120,10 +120,11 @@ Mettre capture d'écran
 3. Cliquer sur le bouton settings    
 Configuration **ROM-PATH** qui indique le chemin vers la source de vos roms.   
 Cliquer sur le bouton **ADD**.
-Une fois fait cliquez sur **Set default**.    
+Une fois fait cliquez sur **Set as def**.    
 <a href="http://www.zimagez.com/zimage/settings10.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/settings10.png" alt="Visionner l'image" /></a>   
 
-Configuration de ADD-PATH qui indique la dossier de destination de vos roms. (un doute à verifier)  
+Configuration de ADD-PATH qui indique la dossier de destination de vos roms.
+Cliquer sur le bouton **ADD**.
 
 Mettre capture d'écran   
 
@@ -157,18 +158,18 @@ Patientez ça peut être long.
    
 ### Séparer un romset en fonction de son système (bios) 
    
-Dans recalboxOS, nous avons séparé les roms arcade en 3 groupes : mame, fba_libretro et neogeo.  
-Attention pour neogeo par défaut, l'émulateur utilisé est fba_libretro, si vous souhaitez utiliser mame 2003 il vous faudra modifier l'émulateur utilisé par défaut du système.  
-Menu Emulationstation (bouton start) puis options jeux > Avanced > neogeo > modifier les options souhaitées.   
-Pour séparer les roms neogeo contenu dans votre romset mame ou fba_libretro, il suffit de lancer "scanner" puis de cliquer sur le bouton **Systems**.
-Dans la colone description trouver neogeo puis cliquer sur la colonne **Assigned SysDefPath** et attribuer un chemin vers un dossier (ex:mame_neogeo) puis cliquer sur le bouton **Move Sets**.   
-Vérifier votre dossier.   
+Dans recalboxOS, nous avons séparé les roms arcade en 3 groupes : mame, fba_libretro et neogeo.     
+Attention pour neogeo par défaut, l'émulateur utilisé est fba_libretro, si vous souhaitez utiliser mame 2003 il vous faudra modifier l'émulateur utilisé par défaut du système.     
+Menu Emulationstation (bouton start) puis options jeux > Avanced > neogeo > modifier les options souhaitées.      
+Pour séparer les roms neogeo contenu dans votre romset mame ou fba_libretro, il suffit de lancer "scanner" puis de cliquer sur le bouton **Systems**.   
+Dans la colone description trouver neogeo puis cliquer sur la colonne **Assigned SysDefPath** et attribuer un chemin vers un dossier (ex:mame_neogeo) puis cliquer sur le bouton **Move Sets**.     
+Vérifier votre dossier.      
  
-### Créer votre fichier dat : 
-
-Vous avez vérifier votre romset avec clrmamepro via la fonction Scanner.
-Pour créer un fichier dat personnalisé vous pouvez utiliser le fonction **dir2dat** disponible dans le **Profil**.   
-Exemple : mame0.78_parent_only.dat, mame0.78_neogeo_only.dat   
+### Créer votre fichier dat :    
+   
+Vous avez vérifier votre romset avec clrmamepro via la fonction Scanner.   
+Pour créer un fichier dat personnalisé vous pouvez utiliser le fonction **dir2dat** disponible dans le **Profil**.      
+Exemple : mame0.78_parent_only.dat, mame0.78_neogeo_only.dat      
 
 Note :    
 déplacer `https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/FBA_libretro_NEOGEO_only.dat`   
