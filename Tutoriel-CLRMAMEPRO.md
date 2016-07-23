@@ -118,26 +118,29 @@ Puis cliquer sur le bouton **default**, patientez pendant le scan, et une fenêt
 Mettre capture d'écran
 
 3. Cliquer sur le bouton settings    
-Configuration **ROM-PATH** qui indique le chemin vers la source de vos roms.   
-Cliquer sur le bouton **ADD**.
-Une fois fait cliquez sur **Set as def**.    
-<a href="http://www.zimagez.com/zimage/settings10.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/settings10.png" alt="Visionner l'image" /></a>   
+Configuration **ROM-PATH** (1) qui indique le chemin vers la source de vos roms.   
+Cliquer sur le bouton **ADD** (2). 
+Une fois fait cliquez sur **Set as def** (3)  Valider par ok   
+   
+<a href="http://www.zimagez.com/zimage/settings11.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/settings11.png" alt="Visionner l'image" /></a>  
 
 Configuration de ADD-PATH qui indique la dossier de destination de vos roms.
 Cliquer sur le bouton **ADD**.
 
 <a href="http://www.zimagez.com/zimage/addpath.php" target="_blank" title="add path"><img src="http://www.zimagez.com/miniature/addpath.png" alt="add path" /></a>   
     
+Ferme la fenêtre.   
+   
 Note : vous pouvez ajouter d'autres chemins vers les dossiers samples par exemple.
 
 ###Fonction Scanner : Vérification de votre romset.   
     
-1. Cliquer sur le bouton Scanner  
-2. Choisir l'option correspondant à votre romset non merged, split-merge, merged.
-3. Cliquer sur New Scanner.   
+1. Cliquer sur le bouton Scanner 
+2. Cocher set, roms, et samples si vous avez configurer les chemins (1)
+3. Choisir l'option correspondant à votre romset non merged, split-merge, merged. (2)
+4. Cliquer sur New Scanner.   
     
-
-<a href="http://www.zimagez.com/zimage/scanner9.php" target="_blank" title="scanner"><img src="http://www.zimagez.com/miniature/scanner9.png" alt="scanner" /></a>   
+<a href="http://www.zimagez.com/zimage/scanner10.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/scanner10.png" alt="Visionner l'image" /></a> 
    
 
 ###Fonction Rebuild : créer votre romset.
