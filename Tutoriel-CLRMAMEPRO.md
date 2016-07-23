@@ -138,7 +138,7 @@ Note : vous pouvez ajouter d'autres chemins vers les dossiers samples par exempl
 1. Cliquer sur le bouton Scanner 
 2. Cocher set, roms, et samples si vous avez configurer les chemins (1)
 3. Choisir l'option correspondant à votre romset non merged, split-merge, merged. (2)
-4. Cliquer sur New Scanner.   
+4. Cliquer sur New Scanner.(3)   
     
 <a href="http://www.zimagez.com/zimage/scanner10.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/scanner10.png" alt="Visionner l'image" /></a> 
    
@@ -165,20 +165,44 @@ Patientez ça peut être long.
    
 Dans recalboxOS, nous avons séparé les roms arcade en 3 groupes : mame, fba_libretro et neogeo.   
         
-Attention pour neogeo par défaut, l'émulateur utilisé est fba_libretro, si vous souhaitez utiliser mame 2003 il vous faudra modifier l'émulateur utilisé par défaut du système.     
+Attention Neogeo par défaut, l'émulateur utilisé est fba_libretro, si vous souhaitez utiliser mame 2003 il vous faudra modifier l'émulateur utilisé par défaut du système.     
 Menu Emulationstation (bouton start) puis options jeux > Avanced > neogeo > modifier les options souhaitées.   
    
-Pour séparer les roms neogeo contenu dans votre romset mame ou fba_libretro, il suffit de lancer "scanner" puis de cliquer sur le bouton **Systems**.   
+Pour séparer les roms neogeo contenu dans votre romset mame ou fba_libretro, il suffit de lancer "Merge" puis de cliquer sur le bouton **Systems**.   
 
-Dans la colonne description trouver neogeo puis cliquer sur la colonne **Assigned SysDefPath** (1) et attribuer un chemin vers un dossier (ex:neogeo) puis cliquer sur le bouton **Move Sets** (2).     
+1. Cliquer sur le bouton AutoAssign - les systèmes sont assignés vers votre dossier de roms.   
+2. Cliquer sur le bouton None, ça déselectionne tous les sysèmes   
+3. Cocher uniquement la case [Bios]Neo geo 
+   
+<a href="http://www.zimagez.com/zimage/systemsassignedsystem-default-paths0.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/systemsassignedsystem-default-paths0.png" alt="Visionner l'image" /></a>  
 
-Vérifier votre dossier.      
+1. Choisir Non-Merged set
+2. Dans la zone Move Set to, indiquer un dossier pour vos roms neogeo.
+3. Cliquer sur (Un)Merge   
+   
+<a href="http://www.zimagez.com/zimage/mergemoveset.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/mergemoveset.png" alt="Visionner l'image" /></a>
+   
+Vérifier votre dossier.
+          
+
  
 ### Créer votre fichier dat :    
    
 Vous avez vérifier votre romset avec clrmamepro via la fonction Scanner.   
-Pour créer un fichier dat personnalisé vous pouvez utiliser le fonction **dir2dat** disponible dans le **Profil**.      
-Exemple : mame0.78_parent_only.dat, mame0.78_neogeo_only.dat      
+Pour créer un fichier dat personnalisé vous pouvez utiliser le fonction **dir2dat** disponible dans le **Profil**.   
+   
+<a href="http://www.zimagez.com/zimage/dir2datprofil.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/dir2datprofil.png" alt="Visionner l'image" /></a>
+      
+Exemple : mame0.78_parent_only.dat, mame0.78_neogeo_only.dat 
+
+1. Indiquer le dossier
+2. Choisir le format xml
+3. Indiquer des informations
+4. Cliquer sur le bouton Create.   
+    
+<a href="http://www.zimagez.com/zimage/dir2dat0.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/dir2dat0.png" alt="Visionner l'image" /></a> 
+    
+     
 
 Note :    
 déplacer `https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/FBA_libretro_NEOGEO_only.dat`   
