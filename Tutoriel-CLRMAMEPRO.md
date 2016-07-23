@@ -95,9 +95,10 @@ Les  noms de roms clones sont généralement suivie d'une lettre pour les diffé
 
 | Mode| Non-Merged |  Split-Merged| Merged |
 | :--------------: | :--------------: | :--------------: |:--------------: |
-|parent      |  	|||
+|parent  |  rom 1 nom : abcd crc : 1234	|||
+||rom 2 nom : azerty crc : 789|||
 |clone 1 |	 | 	| |
-|clone 2 	| 	  |	||   
+|clone 2 | 	  |	||   
 * Tableau à compléter.   
 Source [tuto Clrmamepro en fr détaillé](http://clrmamepro.free.fr/merger.php)
 
