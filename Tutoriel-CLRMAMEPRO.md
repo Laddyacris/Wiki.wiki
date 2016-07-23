@@ -168,7 +168,9 @@ Dans recalboxOS, nous avons séparé les roms arcade en 3 groupes : mame, fba_li
 Attention Neogeo par défaut, l'émulateur utilisé est fba_libretro, si vous souhaitez utiliser mame 2003 il vous faudra modifier l'émulateur utilisé par défaut du système.     
 Menu Emulationstation (bouton start) puis options jeux > Avanced > neogeo > modifier les options souhaitées.   
    
-Pour séparer les roms neogeo contenu dans votre romset mame ou fba_libretro, il suffit de lancer "Merge" puis de cliquer sur le bouton **Systems**.   
+Pour séparer les roms neogeo contenu dans votre romset mame ou fba_libretro, il suffit de lancer "Merge" puis de cliquer sur le bouton **Systems**.  
+   
+Le nombre de systèmes peut varier en fonction du fichier dat que vous avez chargé. 
 
 1. Cliquer sur le bouton AutoAssign - les systèmes sont assignés vers votre dossier de roms.   
 2. Cliquer sur le bouton None, ça déselectionne tous les sysèmes   
