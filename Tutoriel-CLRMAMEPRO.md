@@ -126,7 +126,9 @@ Une fois fait cliquez sur **Set as def**.
 Configuration de ADD-PATH qui indique la dossier de destination de vos roms.
 Cliquer sur le bouton **ADD**.
 
-Mettre capture d'écran   
+<a href="http://www.zimagez.com/zimage/addpath.php" target="_blank" title="add path"><img src="http://www.zimagez.com/miniature/addpath.png" alt="add path" /></a>   
+    
+Note : vous pouvez ajouter d'autres chemins vers les dossiers samples par exemple.
 
 ###Fonction Scanner : Vérification de votre romset.   
     
