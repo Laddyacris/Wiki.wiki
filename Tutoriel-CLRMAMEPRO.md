@@ -160,11 +160,15 @@ Patientez ça peut être long.
    
 ### Séparer un romset en fonction de son système (bios) 
    
-Dans recalboxOS, nous avons séparé les roms arcade en 3 groupes : mame, fba_libretro et neogeo.     
+Dans recalboxOS, nous avons séparé les roms arcade en 3 groupes : mame, fba_libretro et neogeo.   
+        
 Attention pour neogeo par défaut, l'émulateur utilisé est fba_libretro, si vous souhaitez utiliser mame 2003 il vous faudra modifier l'émulateur utilisé par défaut du système.     
-Menu Emulationstation (bouton start) puis options jeux > Avanced > neogeo > modifier les options souhaitées.      
+Menu Emulationstation (bouton start) puis options jeux > Avanced > neogeo > modifier les options souhaitées.   
+   
 Pour séparer les roms neogeo contenu dans votre romset mame ou fba_libretro, il suffit de lancer "scanner" puis de cliquer sur le bouton **Systems**.   
-Dans la colone description trouver neogeo puis cliquer sur la colonne **Assigned SysDefPath** et attribuer un chemin vers un dossier (ex:mame_neogeo) puis cliquer sur le bouton **Move Sets**.     
+
+Dans la colonne description trouver neogeo puis cliquer sur la colonne **Assigned SysDefPath** (1) et attribuer un chemin vers un dossier (ex:neogeo) puis cliquer sur le bouton **Move Sets** (2).     
+
 Vérifier votre dossier.      
  
 ### Créer votre fichier dat :    
