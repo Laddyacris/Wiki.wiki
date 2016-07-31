@@ -2,8 +2,8 @@ L'idée créer des tutos clrmamepro en quelques clics :
 /!\ Tutoriel en cours de rédaction.
   
 - Qu'est ce qu'un fichier dat   
-- Introduction rom parent, clone.
 - Les bios en arcade
+- Introduction rom parent, clone.
 - Installer et Configuration CLRMamePro
 - Vérifier son romset : scanner
 - Mise à jour de son romset : rebuild
