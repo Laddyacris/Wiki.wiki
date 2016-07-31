@@ -1,6 +1,7 @@
 L'idée créer des tutos clrmamepro en quelques clics :  
 /!\ Tutoriel en cours de rédaction.
   
+- Qu'est ce qu'un fichier dat   
 - Introduction rom parent, clone.
 - Les bios en arcade
 - Installer et Configuration CLRMamePro
@@ -8,6 +9,16 @@ L'idée créer des tutos clrmamepro en quelques clics :
 - Mise à jour de son romset : rebuild
 - Séparer son romset en fonction d'un système (neogeo)
 - Créer un fichier dat.
+
+### Qu'est ce qu'un fichier dat ?   
+    
+Les fichiers dat sont des fichiers textes avec des informations sur les jeux émulés avec une version spécifique de MAME.   
+Dans ses fichiers DAT on trouve les informations pour des sets particuliers comme :   
+nom de la rom (name); information de fusion, rom parent ou clone de, CRC pour chaque rom.   
+CRC est un algorythme qui permet de vérifier l'intégrité d'un fichier.  
+   
+Exemple : A mettre   
+
 
 #####Tableau des versions disponibles sur Recalbox manque la version de RPI j'ai pas parlé de imame4all et piFBA.  
 
@@ -120,7 +131,7 @@ Mettre capture d'écran
 
 3. Cliquer sur le bouton settings    
 Configuration **ROM-PATH** (1) qui indique le chemin vers la source de vos roms.   
-Cliquer sur le bouton **ADD** (2). 
+Cliquer sur le bouton **ADD** (2).    
 Une fois fait cliquez sur **Set as def** (3)  Valider par ok   
    
 <a href="http://www.zimagez.com/zimage/settings11.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/settings11.png" alt="Visionner l'image" /></a>  
