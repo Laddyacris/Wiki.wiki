@@ -17,7 +17,30 @@ Dans ses fichiers DAT on trouve les informations pour des sets particuliers comm
 nom de la rom (name); information de fusion, rom parent ou clone de, CRC pour chaque rom.   
 CRC est un algorythme qui permet de vérifier l'intégrité d'un fichier.  
    
-Exemple : A mettre   
+Exemple : A mettre    
+    
+Entête  
+```
+<datafile>
+	<header>
+		<name>MAME</name>
+		<description>MAME 0.78</description>
+		<category>EMULATION</category>
+		<version>0.78</version>
+		<date>-not specified-</date>
+		<author>AntoPISA</author>
+		<email>progettosnaps@gmail.com</email>
+		<homepage>http://www.progettosnaps.net/</homepage>
+		<url>-not specified-</url>
+		<comment>-not specified-</comment>
+		<clrmamepro/>
+	</header>
+```   
+   
+Infomation rom   
+```   
+
+```
 
 
 #####Tableau des versions disponibles sur Recalbox manque la version de RPI j'ai pas parlé de imame4all et piFBA.  
