@@ -14,7 +14,7 @@ L'idée créer des tutos clrmamepro en quelques clics :
     
 Les fichiers dat sont des fichiers textes avec des informations sur les jeux émulés avec une version spécifique de MAME.   
 Dans ses fichiers dat, on trouve les informations pour des sets particuliers comme :   
-nom de la rom (name); information de fusion (merge), rom parent (romof) ou clone de (cloneof), CRC pour chaque rom.   
+nom de la rom (name), année (year), fabricant (manufacturer), information de fusion (merge), rom parent (romof) ou clone de (cloneof), taille de la rom (size), CRC pour chaque rom.   
 CRC est un algorithme qui permet de vérifier l'intégrité d'un fichier, clrmamepro l'utilise pour vérifier vos rom-sets.
   
 Exemple : A mettre    
@@ -155,9 +155,9 @@ Voici la liste des bios présents dans votre romset qui sont nécessaire au fonc
 | System GX  	|  	Konami  	| **konamigx.zip**| 
 | Taito FX1  	|   	Taito  	| taitofx1.zip	| 
 | Taito GNET  	|   	Taito  	| taitogn.zip	| 
-| TPS  	|  	Tecmo  	|tps.zip	
+| TPS  	|  	Tecmo  	|tps.zip	|
 | ZN1  	|   	Capcom  	| cpzn1.zip	| 
-|  ZN2  	|   	Capcom  	| cpzn2.zip	|    
+| ZN2  	|   	Capcom  	| cpzn2.zip	|    
    
 Source : [mamedb.com](http://www.mamedb.com/category/BIOS?start=20)   
 **en gras : les bios obligatoires à avoir**   
@@ -251,7 +251,7 @@ Conseil : travailler toujours sur un copie de votre romset avant d'utiliser ce l
 
 Exemple avec Mslug3 - à faire   
    
-En admettant que vous ayez récupérer un romset non-merged c'est à dire qu'il contient les roms parents avec les roms clones.
+En admettant que vous ayez récupérer un romset **non-merged** c'est à dire qu'il contient les roms parents avec les roms clones.
 
 1. Cliquer sur le bouton scanner, Décocher samples, chd, et choisir Non-Merged Set, fermer la fenêtre en cliquant sur le croix en haut à droite.     
 <a href="http://www.zimagez.com/zimage/scanner9.php" target="_blank" title="scanner"><img src="http://www.zimagez.com/miniature/scanner9.png" alt="scanner" /></a> 
