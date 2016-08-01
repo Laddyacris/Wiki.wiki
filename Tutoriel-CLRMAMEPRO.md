@@ -185,7 +185,7 @@ Pour séparer les roms neogeo contenu dans votre romset mame ou fba_libretro, il
 Le nombre de systèmes peut varier en fonction du fichier dat que vous avez chargé. 
 
 1. Cliquer sur le bouton AutoAssign - les systèmes sont assignés vers votre dossier de roms.   
-2. Cliquer sur le bouton None, ça déselectionne tous les sysèmes   
+2. Cliquer sur le bouton None, ça désélectionne tous les systèmes   
 3. Cocher uniquement la case [Bios]Neo geo 
    
 <a href="http://www.zimagez.com/zimage/systemsassignedsystem-default-paths0.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/systemsassignedsystem-default-paths0.png" alt="Visionner l'image" /></a>  
@@ -217,6 +217,12 @@ Exemple : mame0.78_parent_only.dat, mame0.78_neogeo_only.dat
 <a href="http://www.zimagez.com/zimage/dir2dat0.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/dir2dat0.png" alt="Visionner l'image" /></a> 
     
      
+###DatWorkshop Pro   
+    
+[DatworkShop Pro](http://www.emulab.it/dwp/DWP%202.3.0%20Setup.exe) est une interface graphique utilisant les utilitaires en ligne de commande [datutils, MAMEdiff de Logiqx](http://www.logiqx.com/Tools/). Il permet de gérer vos fichiers DATS mais aussi de travailler dessus pour les convertir en xml ou de créer un romset parent-only et autres.
+
+Tuto à faire  
+  
 
 Note :    
 déplacer `https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/FBA_libretro_NEOGEO_only.dat`   
