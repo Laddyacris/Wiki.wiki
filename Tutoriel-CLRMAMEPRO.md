@@ -2,7 +2,8 @@ L'idée créer des tutos clrmamepro en quelques clics :
 /!\ Tutoriel en cours de rédaction.
   
 - Qu'est ce qu'un fichier dat   
-- Les bios en arcade
+- Tableau des fichiers dat disponible pour les émulateurs arcade de recalboxOS 
+- Les bios en arcade   
 - Introduction rom parent, clone.
 - Installer et Configuration CLRMamePro
 - Vérifier son romset : scanner
@@ -111,7 +112,7 @@ Infomation rom
 ```   
 
 
-#####Tableau des versions disponibles sur Recalbox manque la version de RPI j'ai pas parlé de imame4all et piFBA.  
+###Tableau des versions disponibles sur Recalbox manque la version de RPI j'ai pas parlé de imame4all et piFBA.  
 
 | Version | Emulateur | Core | Dat Files | Path | Bios | Compatibility list |
 | :--------------: | :--------------: | :--------------: |:--------------: |:--------------: |:--------------: |:--------------: |
