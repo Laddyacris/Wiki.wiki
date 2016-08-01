@@ -9,7 +9,8 @@ L'idée créer des tutos clrmamepro en quelques clics :
 - Vérifier son romset : scanner
 - Mise à jour de son romset : rebuild
 - Séparer son romset en fonction d'un système (neogeo)
-- Créer un fichier dat.
+- Créer un fichier dat   
+- Datworkshop Pro : manipuler les fichiers dat
 
 ### Qu'est ce qu'un fichier dat ?   
     
