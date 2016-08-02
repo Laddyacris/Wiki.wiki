@@ -329,7 +329,7 @@ Consulter :
 
 
 
-###Travaux   
+###Travaux : Option set informations    
 Après configuration de clrmamepro, lancer le scan de votre romset.   
 Une fenêtre nommé set information apparaît.   
 Cliquer sur le bouton set information   
