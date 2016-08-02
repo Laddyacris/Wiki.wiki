@@ -299,7 +299,7 @@ Pour créer un fichier dat personnalisé vous pouvez utiliser le fonction **dir2
    
 <a href="http://www.zimagez.com/zimage/dir2datprofil.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/dir2datprofil.png" alt="Visionner l'image" /></a>
       
-Exemple : mame0.78_parent_only.dat, mame0.78_neogeo_only.dat 
+Exemple : mame0.78_neogeo_only.dat 
 
 1. Indiquer le dossier
 2. Choisir le format xml
