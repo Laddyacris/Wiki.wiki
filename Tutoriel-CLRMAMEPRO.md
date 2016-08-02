@@ -330,16 +330,16 @@ Consulter :
 
 
 ###Travaux   
-Après configuration de clrmamepro, lancer le scan de votre romset.
-Une fenêtre nommé set information apparait.
-Cliquer sur le bouton set information
-Pour créer un fichier dat contenant uniquement les roms parentes 
-Cliquer sur le bouton avail.sets
-Décocher les cases clones et parent si cochées
-Entrer les informations suivantes: `%c=?*`   
-Vous remarquerez que seuls les clones sont sélectionnés   
-Cliquez sur le bouton invert ; la selection est inversée et maintenant les roms parentes sont sélectionnées   
-Cliquez sur le bouton export ; donner un nom à votre fichier dat (mame2003_parent_only)
+Après configuration de clrmamepro, lancer le scan de votre romset.   
+Une fenêtre nommé set information apparaît.   
+Cliquer sur le bouton set information   
+Pour créer un fichier dat contenant uniquement les roms parentes    
+Cliquer sur le bouton avail.sets   
+Décocher les cases clones et parent si cochées   
+Entrer les informations suivantes: `%c=?*`    
+Vous remarquerez que seuls les clones sont sélectionnés      
+Cliquez sur le bouton invert ; la sélection est inversée et maintenant les roms parentes sont sélectionnées      
+Cliquez sur le bouton export ; donner un nom à votre fichier dat (mame2003_parent_only)   
  
 Prochain tuto : romlister...  
 
