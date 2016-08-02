@@ -302,10 +302,10 @@ Pour créer un fichier dat personnalisé vous pouvez utiliser le fonction **dir2
       
 Exemple : mame0.78_neogeo_only.dat 
 
-1. Indiquer le dossier
-2. Choisir le format xml
-3. Indiquer des informations
-4. Cliquer sur le bouton Create.   
+1. Indiquer le dossier (1)
+2. Choisir le format xml (2)
+3. Indiquer des informations (3)
+4. Cliquer sur le bouton Create.(4)   
     
 <a href="http://www.zimagez.com/zimage/dir2dat0.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/dir2dat0.png" alt="Visionner l'image" /></a> 
     
@@ -314,7 +314,13 @@ Exemple : mame0.78_neogeo_only.dat
     
 [DatworkShop Pro](http://www.emulab.it/dwp/DWP%202.3.0%20Setup.exe) est une interface graphique utilisant les utilitaires en ligne de commande [datutils, MAMEdiff de Logiqx](http://www.logiqx.com/Tools/). Il permet de gérer vos fichiers DATS mais aussi de travailler dessus pour les convertir en xml ou de créer un romset parent-only et autres.
 
-Tuto à faire  
+Tuto à faire 
+
+1. Configuration datworkshop Pro avec clrmamepro   
+2. Dat Explorer   
+3. Custom DAT File   
+4. Wish list find file finder   
+
   
 
 Note :    
