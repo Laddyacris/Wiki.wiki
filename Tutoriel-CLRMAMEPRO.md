@@ -344,7 +344,10 @@ Permet d'importer votre fichier dat et de l’éditer.
 4. ressource set indique les listes des bios systèmes référencés par votre fichier Dat et qui logiquement doivent se trouver dans votre romset. N'hésitez pas à vérifier.   
 5. Gameset et description : liste des noms des sets (gameset) avec le nom du jeu (description).    
 6.Set info : donne des informations complètes sur le set (nom, description, éditeur, année de sortie du jeu, cloneof indique si le set est un clone d'un jeu; romof indique la rom parente; sampleof si il existe un sample audio pour le clone.   
-7. Liste du contenu du set du jeu.   
+7. Liste du contenu du set du jeu.    
+    
+<a href="http://www.zimagez.com/zimage/datworkshopdatexplorer.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/datworkshopdatexplorer.png" alt="Visionner l'image" /></a>   
+      
 
 #### Custom DAT File   
   
@@ -353,6 +356,8 @@ Permet d'importer votre fichier dat et de l’éditer.
 3. Indiquer le destination de votre nouveau fichier dat.   
 4. Cocher les informations que vous ne souhaitez pas conservés, dans l'exemple je souhaite créer un fichier dat contenant uniquement les roms parentes sans les clones.   
 5. Cliquez sur le bouton create. Patientez. Une fois terminée; charger votre nouveau fichier dat et editer les informations (dat info).   
+   
+<a href="http://www.zimagez.com/zimage/customdatfile.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/customdatfile.png" alt="Visionner l'image" /></a>   
    
 #### Wish list find file finder     
     
@@ -365,7 +370,10 @@ b. scan dest folder
 c. copy to destination   
 d. move to destination     
 Personnellement; j'ai choisi **copy to destination**.   
-5. Cliquer sur Start   (5)  
+5. Cliquer sur Start   (5)     
+    
+<a href="http://www.zimagez.com/zimage/wishlist.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/wishlist.png" alt="Visionner l'image" /></a>   
+
 
   
 
