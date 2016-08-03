@@ -14,10 +14,14 @@ L'idée créer des tutos clrmamepro en quelques clics :
 - [Créer un fichier dat à partir d'un dossier](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#cr%C3%A9er-votre-fichier-dat-)   
 - [Datworkshop Pro : manipuler les fichiers dat](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#datworkshop-pro)
     
-### Définitions mots   
-- set :  
-- rom
-- clone   
+### Définitions    
+- jeu (game) : indique le nom du jeu    
+- set : chacun de versions de jeux   
+- clone : version d'un jeu différent de l'original  
+- rom : fichier contenu dans un set.
+- rom set : ensemble de fichiers (roms) contenu dans un set   
+
+Exemple :  
     
 ### Qu'est ce qu'un fichier dat ?   
     
