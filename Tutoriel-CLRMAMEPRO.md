@@ -1,6 +1,7 @@
 L'idée créer des tutos clrmamepro en quelques clics :  
 /!\ Tutoriel en cours de rédaction.
   
+- Définition des mots set; romset; clone   
 - [Qu'est ce qu'un fichier dat](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#quest-ce-quun-fichier-dat-)  
 - [Tableau des fichiers dat disponible pour les émulateurs arcade de recalboxOS](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#tableau-des-versions-disponibles-sur-recalbox-manque-la-version-de-rpi-jai-pas-parl%C3%A9-de-imame4all-et-pifba) 
 - [Les bios en arcade](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#les-bios-en-arcade-)  
@@ -12,7 +13,12 @@ L'idée créer des tutos clrmamepro en quelques clics :
 - [Séparer son romset en fonction d'un système (neogeo)](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#s%C3%A9parer-un-romset-en-fonction-de-son-syst%C3%A8me-bios)
 - [Créer un fichier dat à partir d'un dossier](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#cr%C3%A9er-votre-fichier-dat-)   
 - [Datworkshop Pro : manipuler les fichiers dat](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#datworkshop-pro)
-
+    
+### Définitions mots   
+- set :  
+- rom
+- clone   
+    
 ### Qu'est ce qu'un fichier dat ?   
     
 Les fichiers dat sont des fichiers textes avec des informations sur les jeux émulés avec une version spécifique de MAME.   
@@ -316,10 +322,36 @@ Exemple : mame0.78_neogeo_only.dat
 
 Tuto à faire 
 
-1. Configuration datworkshop Pro avec clrmamepro   
-2. Dat Explorer   
-3. Custom DAT File   
-4. Wish list find file finder   
+####Configuration datworkshop Pro avec clrmamepro   
+Menu Tools > Options > onglet Ext Tools   
+Indiquer le chemin de l'exécutalble de clrmamepro : cmpro64.exe   
+Cette configuration permet d'exporter votre fichier dat vers un nouveau profil de clrmamepro.   
+   
+Pour une meilleure confort de gestion de vos fichiers dat; je vous conseille de les placer dans le dossier du logiciel 7 `%programfiles%\Dat Workshop Pro\DatFiles`   
+   
+Les fichiers Dat apparaîtront directement dans l'interface du logiciel
+
+#### Dat Explorer   
+
+Permet d'importer votre fichier dat et de l’éditer.   
+1. Sélectionner votre fichier dat.   
+2. Cliquer sur le bouton dat explorer.   
+3. Dat info donne des renseignements sur l'auteur du fichier dat, la version de mame. Vous pouvez éditer ses informations en double cliquant sur les informations. Utile lorsque vous créez votre fichier dat personnalisé.   
+4. ressource set indique les listes des bios systèmes référencés par votre fichier Dat et qui logiquement doivent se trouver dans votre romset. N'hésitez pas à vérifier.   
+5. Gameset et description : liste des noms des sets (gameset) avec le nom du jeu (description).    
+6.Set info : donne des informations complètes sur le set (nom, description, éditeur, année de sortie du jeu, cloneof indique si le set est un clone d'un jeu; romof indique la rom parente; sampleof si il existe un sample audio pour le clone.   
+7. Liste du contenu du set du jeu.   
+
+#### Custom DAT File   
+   
+
+#### Wish list find file finder   
+
+1. Indiquer la source de votre fichier dat   
+2. Cliquer sur le bouton select all  
+3. Indiquer le destination de votre nouveau fichier dat.   
+4. Cocher les informations que vous ne souhaitez pas conservés, dans l'exemple je souhaite créer un fichier dat contenant uniquement les roms parentes sans les clones.   
+5. Cliquez sur le bouton create. Patientez. Une fois terminée; charger votre nouveau fichier dat et editer les informations (dat info).   
 
   
 
