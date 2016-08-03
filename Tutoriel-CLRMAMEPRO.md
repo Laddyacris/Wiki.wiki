@@ -343,15 +343,25 @@ Permet d'importer votre fichier dat et de l’éditer.
 7. Liste du contenu du set du jeu.   
 
 #### Custom DAT File   
-   
-
-#### Wish list find file finder   
-
+  
 1. Indiquer la source de votre fichier dat   
 2. Cliquer sur le bouton select all  
 3. Indiquer le destination de votre nouveau fichier dat.   
 4. Cocher les informations que vous ne souhaitez pas conservés, dans l'exemple je souhaite créer un fichier dat contenant uniquement les roms parentes sans les clones.   
 5. Cliquez sur le bouton create. Patientez. Une fois terminée; charger votre nouveau fichier dat et editer les informations (dat info).   
+   
+#### Wish list find file finder     
+    
+1. Charger le fichier dat précédemment créé (1)
+2. Charger le dossier source de vos roms (2)  
+3. Charger le dossier de destination pour vos roms(3)
+4. Dans la zone action il y a plusieurs possibilités :    (4)    
+a. scan source folder      
+b. scan dest folder   
+c. copy to destination   
+d. move to destination     
+Personnellement; j'ai choisi **copy to destination**.   
+5. Cliquer sur Start   (5)  
 
   
 
