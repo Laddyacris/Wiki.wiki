@@ -1,10 +1,12 @@
-Les <strong>Dip Switches</strong> dans Fba libretro sont disponibles   
+Les <strong>Dip Switches</strong> dans Fba libretro sont disponibles.   
+   
 
+Vérifier si l'option est activée.   
 Activation de l'option  <strong>Use per-game core option</strong>   
 Menu settings &gt; coniguration &gt; use per-game core option &gt; ON   
 <a href="http://www.zimagez.com/zimage/configure-per-game.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/configure-per-game.png" alt="Visionner l'image" /></a>   
    
-`Quick Menu > Core Options`.   
+`Quick Menu > Options`.   
 Il permet de régler le comportement du jeu    
 Exemple : modifier par exemple la difficulté du jeu. 
         
@@ -12,7 +14,7 @@ Exemple : modifier par exemple la difficulté du jeu.
 <a href="http://www.zimagez.com/zimage/coreoptions2.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/coreoptions2.png" alt="Visionner l'image" /></a>   
 
 
-<em>Note : On peut retrouver des informations sur les jeux en consultant la base de donnée : www.mamedb.com
+<em>Note : On peut retrouver des informations sur les jeux en consultant la base de donnée : www.mamedb.com    
 Exemple : Gunbird : http://www.mamedb.com/game/gunbird</em>   
 
 
