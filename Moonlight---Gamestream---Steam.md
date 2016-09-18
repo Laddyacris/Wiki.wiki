@@ -26,3 +26,6 @@ Maintenant vous êtes prêt pour configurer votre recalbox pour le steaming des 
 5. Executer `./Moonlight.sh pair`,et entrer le code digital donné
 6. Une fois apparaillé, exécuter `./Moonlight.sh init` pour créer les liens vers les roms dans EmulationStation + scraping data
 7. Redémarrer et bon Moonlight !
+
+## Steam
+Créer votre compte
