@@ -27,5 +27,48 @@ Maintenant vous êtes prêt pour configurer votre recalbox pour le steaming des 
 6. Une fois apparaillé, exécuter `./Moonlight.sh init` pour créer les liens vers les roms dans EmulationStation + scraping data
 7. Redémarrer et bon Moonlight !
 
+/!\Attention tous les jeux steam et indépendance
+
 ## Steam
 Créer votre compte
+
+## Ajouter des jeux non steam ou jeux PC dans moonlight.   
+   
+Deux possibilités :   
+- Gestion dans Geforce Experience (scapping inclus)  
+- Gestion dans Steam - Big Picture (non inclus)   
+   
+**A. Gestion dans Geforce Experience**
+    
+Votre jeu est compatible avec la liste disponible [ici](https://shield.nvidia.com/game-stream)   
+Le jeu sera ajouté automatiquement dans Geforce Experience.
+Pour un jeu non géré vous pouvez l'ajouter dans cette façon :   
+
+[capture]   
+
+1. Ouvrir Geforce Experience sur votre PC
+2. Se rendre dans les paramètres
+3. Zone Shields : cliquer sur le bouton ajouter, aller jusqu'à votre executable de jeu. 
+4. Sur votre raspberry, fermer emulationstation (en ssh taper : `/etc/init.d/S31emulationstation stop`)   
+5. `cd /recalbox/scripts/moonlight`    
+6. exécuter `./Moonlight.sh init` pour créer les liens vers les roms dans EmulationStation + scraping data   
+7. Redémarrer emulationstation : `/etc/init.d/S31emulationstation restart`   
+8. Bon moonlight.  
+
+**B. Gestion dans Steam.**
+
+Attention avec cette méthode il n'y a pas de scrap (gamelist+data) disponible dans emulationstation. Vous bénéficiez de l'interface **Big Picture** qui gère les informations de vos jeux.   
+    
+Si vous souhaitez gérer vos jeux indépendants dans steam, voici comment les ajouter :    
+   
+[capture]   
+
+1. Ouvrir Steam   
+2. En bas de page cliquer sur le +  
+3. Entrer le chemin de votre jeu   
+4. Executer steam via moonlight   
+
+
+##Astuces
+
+Connecter votre clavier
