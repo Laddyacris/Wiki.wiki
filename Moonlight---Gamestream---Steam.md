@@ -1,16 +1,16 @@
 #**1. Intro**
 Moonlight est un projet open source de la technologie NVidia's Gamestream. Si votre PC a les caractéristiques requises , vous pouvez steamé la plus part des jeux vers votre recalbox. D'un autre coté, recalbox lit la configuration des manettes depuis Emulationstation et les convertit pour Moonlight.   
 
-## Moonlight features on Recalbox :
-- stream games on your local network or through Internet
-- up to 4 players supported
-- up to 1080p/60fps
-- hardware accelereated H264 decoding on any version of the Raspberry Pi
-- supports keyboard and mouse
-- up to GFE 2.11
+## Caractéristiques de Moonlight sur recalboxOS :
+- Streamer vos jeux en local ou à travers Internet 
+- Jouer jusqu'à 4 joueurs
+- Résolution jusqu'à 1080p/60fps
+- hardware accelereated H264 decoding sur chaque version de raspberry
+- supports clavier et souris
+- support GFE 2.11/ GFE 3.0
 
 ## Requis
-Voici les exgigeances de recalbox et de votre pc pour profiter de Moonlight :
+Voici les exigences de recalbox et de votre pc pour profiter de Moonlight :
 - Une manette configurée dans EMULATIONSTATION (ES)
 - Un compte STEAM (option) OU des jeux indépendants(standalone) supportés par gamesteam.(voir https://shield.nvidia.com/game-stream)
 - Une carte graphique NVIDIA supportée (GPU) (voir http://www.geforce.com/geforce-experience/system-requirements)
