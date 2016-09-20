@@ -42,17 +42,18 @@ Deux possibilités :
     
 Votre jeu est compatible avec la liste disponible [ici](https://shield.nvidia.com/game-stream)   
 Le jeu sera ajouté automatiquement dans Geforce Experience.
-Pour un jeu non géré vous pouvez l'ajouter dans cette façon :   
+Pour un jeu non géré vous pouvez l'ajouter dans cette façon y compris les jeux steams :   
 
-[capture]   
+<a href="http://www.zimagez.com/zimage/geforceexperience.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/geforceexperience.png" alt="Visionner l'image" /></a>
 
-1. Ouvrir Geforce Experience sur votre PC
-2. Se rendre dans les paramètres
-3. Zone Shields : cliquer sur le bouton ajouter, aller jusqu'à votre executable de jeu. 
-4. Sur votre raspberry, fermer emulationstation (en ssh taper : `/etc/init.d/S31emulationstation stop`)   
+Ouvrir Geforce Experience sur votre PC   
+1. Se rendre dans les paramètres   
+2. Cliquer Shield   
+3. Cliquer sur le bouton ajouter, aller jusqu'à votre executable de jeu.   
+4. Sur votre raspberry, fermer emulationstation (en ssh taper : `/etc/init.d/S31emulationstation stop`)      
 5. `cd /recalbox/scripts/moonlight`    
-6. exécuter `./Moonlight.sh init` pour créer les liens vers les roms dans EmulationStation + scraping data   
-7. Redémarrer emulationstation : `/etc/init.d/S31emulationstation restart`   
+6. exécuter `./Moonlight.sh init` pour créer les liens vers les roms dans EmulationStation + scraping data      
+7. Redémarrer emulationstation : `/etc/init.d/S31emulationstation restart`      
 8. Bon moonlight.  
 
 **B. Gestion dans Steam.**
@@ -61,14 +62,16 @@ Attention avec cette méthode il n'y a pas de scrap (gamelist+data) disponible d
     
 Si vous souhaitez gérer vos jeux indépendants dans steam, voici comment les ajouter :    
    
-[capture]   
+<a href="http://www.zimagez.com/zimage/01steam.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/01steam.png" alt="Visionner l'image" /></a>  
 
 1. Ouvrir Steam   
 2. En bas de page cliquer sur le +  
 3. Entrer le chemin de votre jeu   
-4. Executer steam via moonlight   
+4. Exécuter steam via moonlight   
 
 
 ##Astuces
 
-Connecter votre clavier
+- Connecter votre clavier et souris sur votre raspberry.
+- Editer le fichier : ``
+
