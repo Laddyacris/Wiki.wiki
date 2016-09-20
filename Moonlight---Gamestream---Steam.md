@@ -14,7 +14,7 @@ Voici les exigences de recalbox et de votre pc pour profiter de Moonlight :
 - Une manette configurée dans EMULATIONSTATION (ES)
 - Un compte STEAM (option) OU des jeux indépendants(standalone) supportés par gamesteam.(voir https://shield.nvidia.com/game-stream)
 - Une carte graphique NVIDIA supportée (GPU) (voir http://www.geforce.com/geforce-experience/system-requirements)
-- Une  connexion Ethernet est vivement recommandé , le wiki n'est pas assez puissant (lag)
+- Une  connexion Ethernet est vivement recommandé , le wifi n'est pas assez puissant (lag)
 
 Maintenant vous êtes prêt pour configurer votre recalbox pour le steaming des jeux :    
 
