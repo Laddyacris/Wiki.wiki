@@ -202,11 +202,12 @@ Metal Slug 4 (NGM-2630)  	                        mslug4.zip
 mslug4.zip est la rom parente, mslug4h.zip est une rom clone. La rom clone  est dépendante de celle.ci.
 Les  noms de roms clones sont généralement suivie d'une lettre pour les différencier du nom de la rom parente.
 
-### Différence entre Non-Merged set , Split Set, Merged-Set
+### Différence entre Non-Merged set , Split Set, Merged-Set.
 
-- Non-merged sets : Chaque jeu représente une archive comprenant toutes les roms requises par l'émulateur.
-- Split-merged sets : Chaque jeu représente une archive, les jeux parents gardent les roms parentes, les clones gardent seulement leurs roms différentes de leur jeu parent.
-- Merged sets : Seuls les jeux parents représentent une archive, les archives des jeux clones disparaissent et leurs roms sont fusionnées avec leurs parents respectifs
+Il existe 3 méthodes de répartition de roms pour gérer ces différentes versions d'un jeu :   
+- Not Merged Sets : chaque parent et chaque clone auront un zip à part entière contenant toutes les roms dont il a besoin. C'est de loin la méthode qui prend le plus d'espace sur le disque dur, mais vous n'avez plus à vous posez la question de savoir si les clones sont bien avec leurs parents lorsque vous gravez vos roms par exemple.    
+- Split Sets : le set parent a un zip contenant toutes les roms dont il a besoin. Le(s) set(s) clone(s) a un zip qui ne contient que les roms différentes de celle du set parent. Toutefois, les sets clones auront besoin de certaines roms communes, contenues dans le zip parent, pour pouvoir fonctionner. Cette solution est celle qui prend le moins de place sur le disque dur, mais si les sets clones ne sont pas dans le même répertoire que celui des sets parents, ils ne fonctionneront pas.   
+- Merged Sets : parents et clones d'un jeu seront contenus dans un seul gros zip. C'est une solution intermédiaire niveau place. Plus grosse qu'en split et moins qu'en not merged. Le problème de séparation parent/clone est aussi résolu. Le seul inconvénient reste pour mettre à jour ses roms si les clone ne vous intéressent pas.    
 
 | Mode| Non-Merged |  Split-Merged| Merged |
 | :--------------: | :--------------: | :--------------: |:--------------: |
@@ -402,4 +403,5 @@ Cliquez sur le bouton invert ; la sélection est inversée et maintenant les rom
 Cliquez sur le bouton export ; donner un nom à votre fichier dat (mame2003_parent_only)   
  
 Prochain tuto : romlister...  
+
 
