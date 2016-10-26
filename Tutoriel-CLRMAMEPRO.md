@@ -13,6 +13,7 @@ L'idée créer des tutos clrmamepro en quelques clics :
 - [Séparer son romset en fonction d'un système (neogeo)](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#s%C3%A9parer-un-romset-en-fonction-de-son-syst%C3%A8me-bios)
 - [Créer un fichier dat à partir d'un dossier](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#cr%C3%A9er-votre-fichier-dat-)   
 - [Datworkshop Pro : manipuler les fichiers dat](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#datworkshop-pro)
+-[Mettre à jour votre romset]()
     
 ### Définitions    
 - jeu (game) : indique le nom du jeu    
@@ -319,6 +320,37 @@ Exemple : mame0.78_neogeo_only.dat
 4. Cliquer sur le bouton Create.(4)   
     
 <a href="http://www.zimagez.com/zimage/dir2dat0.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/dir2dat0.png" alt="Visionner l'image" /></a> 
+
+###Mise à jour de votre romset.   
+    
+A. Prérequis :   
+- Multiples versions de romsets complets   
+- Mame update pack 
+- Télécharger le fichier dat adéquate   
+- Créer un nouveau profil avec le fichier dat téléchargé précédemment.    
+
+B. Configuration
+- rom-path (le dossier source de vos roms) (1)   
+- add-path (ajouter tous les dossiers de romsets que vous possèdez, plus il y en a mieux c'est. (2)   
+- sample-path (ajouter le dossier samples de vos romsets) (3)   
+- Configurer un dossier de backup (4)   
+   
+C. Scanner votre romset   
+- Cocher les options suivantes : (mettre capture)
+   
+D. Analyse des statistics.  
+Ce qui nous intéresse ici est la partie en haut Missing.   
+Cette partie Missing vous indique les sets, roms, samples manquants. 
+Je vous laisse relire les définitions plus haut.   
+Valider par Ok pour fermer la fenêtre oui, mais quelles sont les sets manquants.
+Il suffit de cliquer sur le bouton Miss list qui vous indiquera les sets manquants.
+   
+Comment faire pour combler les sets manquants.
+Avec le nom indiqué dans le fichier vous pouvez rechercher les sets manquants sur différents moteurs de recherche avec les mots clés suivants : mame nomdufichier.zip  
+Il y a fort à parier que vous tombiez sur des sites proposants les archives manquantes.
+Récupérer les et placer dans un dossier nommé missing par exemple.
+Une fois tous les sets manquants récupérés 
+
     
      
 ###DatWorkshop Pro   
