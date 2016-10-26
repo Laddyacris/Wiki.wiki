@@ -338,18 +338,28 @@ B. Configuration
 C. Scanner votre romset   
 - Cocher les options suivantes : (mettre capture)
    
-D. Analyse des statistics.  
-Ce qui nous intéresse ici est la partie en haut Missing.   
-Cette partie Missing vous indique les sets, roms, samples manquants. 
+D. Analyse des statistics.   
+     
+Ce qui nous intéresse ici est la partie en haut **Missing**.   
+Cette partie **Missing** vous indique les sets, roms, samples manquants.  
 Je vous laisse relire les définitions plus haut.   
-Valider par Ok pour fermer la fenêtre oui, mais quelles sont les sets manquants.
-Il suffit de cliquer sur le bouton Miss list qui vous indiquera les sets manquants.
+Valider par Ok pour fermer la fenêtre, oui mais quelles sont les sets manquants.   
+Il suffit de cliquer sur le bouton **Miss list** qui vous indiquera les sets manquants.   
    
-Comment faire pour combler les sets manquants.
-Avec le nom indiqué dans le fichier vous pouvez rechercher les sets manquants sur différents moteurs de recherche avec les mots clés suivants : mame nomdufichier.zip  
-Il y a fort à parier que vous tombiez sur des sites proposants les archives manquantes.
-Récupérer les et placer dans un dossier nommé missing par exemple.
-Une fois tous les sets manquants récupérés 
+Comment faire pour combler les sets manquants:  
+     
+Avec le nom indiqué dans le fichier vous pouvez rechercher les sets manquants sur différents moteurs de recherche avec les mots clés suivants : mame nomdufichier.zip       
+Il y a fort à parier que vous tombiez sur des sites proposants les archives manquantes.   
+Récupérer les et placer dans un dossier nommé missing par exemple.   
+Une fois tous les sets manquants récupérés , ajouter le dossier dans la partie settings > add-path.
+Relancer un scan. Si tout va bien vous aurez diminuer vos sets manquants.  
+Recommencer autant de fois que nécessaire si il vous en manque.
+   
+Combler les roms manquantes :   
+   
+C'est la partie la plus longue et fastidieuse pour reconstituer vos romsets complets.
+
+
 
     
      
