@@ -346,7 +346,7 @@ Je vous laisse relire les définitions plus haut.
 Valider par Ok pour fermer la fenêtre, oui mais quelles sont les sets manquants.   
 Il suffit de cliquer sur le bouton **Miss list** qui vous indiquera les sets manquants.   
    
-Comment faire pour combler les sets manquants:  
+**Comment faire pour combler les sets manquants:**  
      
 Avec le nom indiqué dans le fichier vous pouvez rechercher les sets manquants sur différents moteurs de recherche avec les mots clés suivants : mame nomdufichier.zip       
 Il y a fort à parier que vous tombiez sur des sites proposants les archives manquantes.   
@@ -354,12 +354,36 @@ Récupérer les et placer dans un dossier nommé missing par exemple.
 Une fois tous les sets manquants récupérés , ajouter le dossier dans la partie settings > add-path.
 Relancer un scan. Si tout va bien vous aurez diminuer vos sets manquants.  
 Recommencer autant de fois que nécessaire si il vous en manque.
-   
-Combler les roms manquantes :   
+
+**Combler les roms manquantes :**   
    
 C'est la partie la plus longue et fastidieuse pour reconstituer vos romsets complets.
+Pour plus de facilité, exporter la liste des roms manquantes.
+
+Analyse d'une rom manquante
+```
+Burger Time (Data East USA) [graphics issues, use parent romset!] [folder: btime3 - parent: btime - size: 56kb]
+missing rom: ab03-3.6b [size: 2048] [CRC32: f699d797]
+missing rom: ab04-3.9b [size: 4096] [CRC32: 5d90c696]
+missing rom: ab05-3.10b [size: 4096] [CRC32: c2b44b7f]
+missing rom: ab05a-3.12b [size: 4096] [CRC32: 12e9f58c]
+missing rom: ab06-3.13b [size: 4096] [CRC32: e0b993ad]
+missing rom: ab07-3.15b [size: 4096] [CRC32: 91986594]
+```
+
+Burger Time (Data East USA) : nom du set 
+[graphics issues, use parent romset!] : il s'agit d'un clone btime3.zip avec des problèmes graphiques, il est conseillé d'utiliser la rom parent btime.zip.   
+[folder: btime3 - parent: btime - size: 56kb] :  rappelez vous  plus haut je vous disais que les roms clone étaient toujours accompagnées d'un chiffre ou lettre. Ici il s'agit d un clone btime3.zip. et sa rom parente est btime.zip
 
 
+missing rom: ab03-3.6b : information sur le fichier (rom) manquant dans l'archive
+[size: 2048] [CRC32: f699d797] : information sur la taille/poids de ce fichier avec la signature CRC pour identifier.   
+En utilisant les informations suivantes dans votre moteur de recherche préféré : ab03-3.6b CRC32: f699d797   
+Il est fort possible que vous trouviez votre rom manquante, il suffit de refaire la recherche sur les autres fichiers. Ils peuvent ou non être contenu déjà dans l'archive récupérée.
+Récupérer vos fichiers manquants que vous placerez dans un dossier missing comme précédemment.  
+Une fois terminée , ne pas oublier d'ajouter le dossier dans settings > add-path.  
+Relancer une nouvelle fois votre scan.
+    
 
     
      
