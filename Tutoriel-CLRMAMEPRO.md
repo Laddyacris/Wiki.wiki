@@ -1,7 +1,7 @@
 L'idée créer des tutos clrmamepro en quelques clics :  
 /!\ Tutoriel en cours de rédaction.
   
-- Définition des mots set; romset; clone   
+- [Définition des mots set; rom; romset; clone](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO/_edit#d%C3%A9finitions)   
 - [Qu'est ce qu'un fichier dat](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#quest-ce-quun-fichier-dat-)  
 - [Tableau des fichiers dat disponible pour les émulateurs arcade de recalboxOS](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#tableau-des-versions-disponibles-sur-recalbox-manque-la-version-de-rpi-jai-pas-parl%C3%A9-de-imame4all-et-pifba) 
 - [Les bios en arcade](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#les-bios-en-arcade-)  
@@ -278,11 +278,11 @@ Cliquer sur le bouton Rebuid.
 <a href="http://www.zimagez.com/zimage/rebuilder0.php" target="_blank" title="rebuild"><img src="http://www.zimagez.com/miniature/rebuilder0.png" alt="rebuild" /></a>   
 Patientez ça peut être long.  
    
-### Séparer un romset en fonction de son système (bios) (A modifier mauvaie méthode)
+### Séparer un romset en fonction de son système (bios) à partir d'un romset complet 
    
 Dans recalboxOS, nous avons séparé les roms arcade en 3 groupes : mame, fba_libretro et neogeo.   
         
-Attention Neogeo par défaut, l'émulateur utilisé est fba_libretro, si vous souhaitez utiliser mame 2003 il vous faudra modifier l'émulateur utilisé par défaut du système.     
+Attention pour Neogeo par défaut, l'émulateur utilisé est fba_libretro, si vous souhaitez utiliser mame 2003 il vous faudra modifier l'émulateur utilisé par défaut du système.     
 Menu Emulationstation (bouton start) puis options jeux > Avanced > neogeo > modifier les options souhaitées.   
    
 Pour séparer les roms neogeo contenu dans votre romset mame ou fba_libretro, il suffit de lancer "Scanner" puis de cliquer sur le bouton **Systems**.  
@@ -297,11 +297,22 @@ Le nombre de systèmes peut varier en fonction du fichier dat que vous avez char
 
 1. Choisir Non-Merged set
 2. Dans la zone Move Set to, indiquer un dossier pour vos roms neogeo.
-3. Cliquer sur (Un)Merge   
+  
+Vérifier votre dossier.   
+    
+###Séparer un romset contenu les roms parents uniquement.   
    
-<a href="http://www.zimagez.com/zimage/mergemoveset.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/mergemoveset.png" alt="Visionner l'image" /></a>
+Il vous suffit de créer un profil avec le fichier dat souhaité. Dans ce cas, mame2003_parent_only.dat (avec ou sans neogeo à vous de voir) .   
+- rom-path (dossier contenant toutes vos roms)   
+- add-path (dossier de destination)   
+- add samples-path (si vous le souhaitez)   
+- Cocher la case backup et indiquer un dossier de backup.   
+- Bouton systems cocher auto-assign.  
    
-Vérifier votre dossier.
+Une fois fait, cliquer sur scan. Et voila, consulter votre dossier source (rom-path) vous verrez que les roms non indiqués dans votre fichier dat, ont été déplacé dans votre dossier backup.   
+    
+
+
           
 
  
@@ -370,10 +381,11 @@ missing rom: ab05a-3.12b [size: 4096] [CRC32: 12e9f58c]
 missing rom: ab06-3.13b [size: 4096] [CRC32: e0b993ad]
 missing rom: ab07-3.15b [size: 4096] [CRC32: 91986594]
 ```
-
-Burger Time (Data East USA) : nom du set 
+    
+Burger Time (Data East USA) : nom du set    
 [graphics issues, use parent romset!] : il s'agit d'un clone btime3.zip avec des problèmes graphiques, il est conseillé d'utiliser la rom parent btime.zip.   
-[folder: btime3 - parent: btime - size: 56kb] :  rappelez vous  plus haut je vous disais que les roms clone étaient toujours accompagnées d'un chiffre ou lettre. Ici il s'agit d un clone btime3.zip. et sa rom parente est btime.zip
+[folder: btime3 - parent: btime - size: 56kb] :  rappelez vous  plus haut je vous disais que les roms clone étaient toujours accompagnées d'un chiffre ou lettre.   
+Ici il s'agit d un clone btime3.zip. et sa rom parente est btime.zip
 
 
 missing rom: ab03-3.6b : information sur le fichier (rom) manquant dans l'archive
