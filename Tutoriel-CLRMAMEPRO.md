@@ -278,20 +278,20 @@ Cliquer sur le bouton Rebuid.
 <a href="http://www.zimagez.com/zimage/rebuilder0.php" target="_blank" title="rebuild"><img src="http://www.zimagez.com/miniature/rebuilder0.png" alt="rebuild" /></a>   
 Patientez ça peut être long.  
    
-### Séparer un romset en fonction de son système (bios) 
+### Séparer un romset en fonction de son système (bios) (A modifier mauvaie méthode)
    
 Dans recalboxOS, nous avons séparé les roms arcade en 3 groupes : mame, fba_libretro et neogeo.   
         
 Attention Neogeo par défaut, l'émulateur utilisé est fba_libretro, si vous souhaitez utiliser mame 2003 il vous faudra modifier l'émulateur utilisé par défaut du système.     
 Menu Emulationstation (bouton start) puis options jeux > Avanced > neogeo > modifier les options souhaitées.   
    
-Pour séparer les roms neogeo contenu dans votre romset mame ou fba_libretro, il suffit de lancer "Merge" puis de cliquer sur le bouton **Systems**.  
+Pour séparer les roms neogeo contenu dans votre romset mame ou fba_libretro, il suffit de lancer "Scanner" puis de cliquer sur le bouton **Systems**.  
    
 Le nombre de systèmes peut varier en fonction du fichier dat que vous avez chargé. 
 
 1. Cliquer sur le bouton AutoAssign - les systèmes sont assignés vers votre dossier de roms.   
 2. Cliquer sur le bouton None, ça désélectionne tous les systèmes   
-3. Cocher uniquement la case [Bios]Neo geo 
+3. Cocher uniquement la case [Bios]Neo geo et choisir un dossier pour neogeo.   
    
 <a href="http://www.zimagez.com/zimage/systemsassignedsystem-default-paths0.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/systemsassignedsystem-default-paths0.png" alt="Visionner l'image" /></a>  
 
