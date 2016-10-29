@@ -12,7 +12,6 @@ L'idée créer des tutos clrmamepro en quelques clics :
 - [Mise à jour de son romset : rebuild](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#fonction-rebuild--cr%C3%A9er-votre-romset)
 - [Séparer son romset en fonction d'un système (neogeo)](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#s%C3%A9parer-un-romset-en-fonction-de-son-syst%C3%A8me-bios)
 - [Créer un fichier dat à partir d'un dossier](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#cr%C3%A9er-votre-fichier-dat-)   
-- [Datworkshop Pro : manipuler les fichiers dat](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#datworkshop-pro)
 -[Mettre à jour votre romset]()
     
 ### Définitions    
@@ -155,7 +154,7 @@ Source [tuto Clrmamepro en fr détaillé](http://clrmamepro.free.fr/merger.php)
 
 ###Configuration CLRMAMEPRO
 
-<a href="http://www.zimagez.com/zimage/clrmamepro.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/clrmamepro.png" alt="Visionner l'image" /></a>
+![clrmamepro](https://github.com/Laddyacris/Wiki/blob/022989684367a1ded99955c03593d44531fc60f9/ClrmamePro/clrmamepro.png)
 
 1. Création du profil.   
 Charger le fichier dat en cliquant sur le bouton **Add DatFile**    
@@ -180,7 +179,7 @@ Une fois fait cliquez sur **Set as def** (3)  Valider par ok
 Configuration de ADD-PATH qui indique la dossier de destination de vos roms.
 Cliquer sur le bouton **ADD**.
 
-<a href="http://www.zimagez.com/zimage/addpath.php" target="_blank" title="add path"><img src="http://www.zimagez.com/miniature/addpath.png" alt="add path" /></a>   
+![destination folder](https://github.com/Laddyacris/Wiki/blob/master/ClrmamePro/addpath.png)
     
 Ferme la fenêtre.   
    
@@ -193,7 +192,7 @@ Note : vous pouvez ajouter d'autres chemins vers les dossiers samples par exempl
 3. Choisir l'option correspondant à votre romset non merged, split-merge, merged. (2)
 4. Cliquer sur New Scanner.(3)   
     
-<a href="http://www.zimagez.com/zimage/scanner10.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/scanner10.png" alt="Visionner l'image" /></a> 
+![scanner-Clrmamepro](https://github.com/Laddyacris/Wiki/blob/022989684367a1ded99955c03593d44531fc60f9/ClrmamePro/Scanner_.png)
    
 
 ###Fonction Rebuild : créer votre romset.
@@ -211,7 +210,7 @@ En admettant que vous ayez récupérer un romset **non-merged** c'est à dire qu
 Indiquer la source de vos roms. 
 Vérifier la destination. Choisir Non-Merged Set, décocher remove match source.
 Cliquer sur le bouton Rebuid.   
-<a href="http://www.zimagez.com/zimage/rebuilder0.php" target="_blank" title="rebuild"><img src="http://www.zimagez.com/miniature/rebuilder0.png" alt="rebuild" /></a>   
+![clrmamepro-rebuild](https://github.com/Laddyacris/Wiki/blob/master/ClrmamePro/Rebuilder_.png)  
 Patientez ça peut être long.  
    
 ### Séparer un romset en fonction de son système (bios) à partir d'un romset complet 
@@ -229,7 +228,7 @@ Le nombre de systèmes peut varier en fonction du fichier dat que vous avez char
 2. Cliquer sur le bouton None, ça désélectionne tous les systèmes   
 3. Cocher uniquement la case [Bios]Neo geo et choisir un dossier pour neogeo.   
    
-<a href="http://www.zimagez.com/zimage/systemsassignedsystem-default-paths0.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/systemsassignedsystem-default-paths0.png" alt="Visionner l'image" /></a>  
+![](https://github.com/Laddyacris/Wiki/blob/master/ClrmamePro/Systems%20%26%20assigned%20System-Default-Paths.png)
 
 1. Choisir Non-Merged set
 2. Dans la zone Move Set to, indiquer un dossier pour vos roms neogeo.
@@ -266,36 +265,62 @@ Exemple : mame0.78_neogeo_only.dat
 3. Indiquer des informations (3)
 4. Cliquer sur le bouton Create.(4)   
     
-<a href="http://www.zimagez.com/zimage/dir2dat0.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/dir2dat0.png" alt="Visionner l'image" /></a> 
+![dir2dat clrmamepro](https://github.com/Laddyacris/Wiki/blob/master/ClrmamePro/Dir2Dat.png)
 
 ###Mise à jour de votre romset.   
     
 A. Prérequis :   
-- Multiples versions de romsets complets   
-- Mame update pack 
-- Télécharger le fichier dat adéquate   
+- Avoir de multiples versions de romsets complets arcade  
+- Avec éventuellement tous les Mame 0.xxx to 0.xxxx Update Pack 
+- Télécharger le fichier dat adéquate souhaité (voir tableau plus haut)  
 - Créer un nouveau profil avec le fichier dat téléchargé précédemment.    
-
+- Faire une sauvegarde de vos romsets sur un disque dur externe, et toujours travailler sur une copie de votre romset à mettre à jour.   
+   
 B. Configuration
 - rom-path (le dossier source de vos roms) (1)   
 - add-path (ajouter tous les dossiers de romsets que vous possèdez, plus il y en a mieux c'est. (2)   
-- sample-path (ajouter le dossier samples de vos romsets) (3)   
+- sample-path (ajouter le dossier samples de vos romsets(optionnel car certains sets ont des samples manquants) (3)   
 - Configurer un dossier de backup (4)   
    
 C. Scanner votre romset   
-- Cocher les options suivantes : (mettre capture)
+- Cocher les options suivantes comme sur la capture.  
+![scanner update](https://github.com/Laddyacris/Wiki/blob/master/ClrmamePro/scanner_update.png)   
+
+Cliquer sur le bouton systems , puis sur Auto-Assign   
+   
+Et enfin cliquer sur le bouton New Scanner, patientez ça peut être long.   
+   
+![Systemdefault](https://github.com/Laddyacris/Wiki/blob/master/ClrmamePro/System-Default-Paths.png)
+
    
 D. Analyse des statistics.   
      
 Ce qui nous intéresse ici est la partie en haut **Missing**.   
 Cette partie **Missing** vous indique les sets, roms, samples manquants.  
-Je vous laisse relire les définitions plus haut.   
+Je vous laisse relire les définitions plus haut.    
+   
+![Satistic](https://github.com/Laddyacris/Wiki/blob/022989684367a1ded99955c03593d44531fc60f9/ClrmamePro/satistic.png)   
+   
+
 Valider par Ok pour fermer la fenêtre, oui mais quelles sont les sets manquants.   
 Il suffit de cliquer sur le bouton **Miss list** qui vous indiquera les sets manquants.   
+    
+![missing list](https://github.com/Laddyacris/Wiki/blob/master/ClrmamePro/misslist.png)
+
+
    
 **Comment faire pour combler les sets manquants:**  
      
-Avec le nom indiqué dans le fichier vous pouvez rechercher les sets manquants sur différents moteurs de recherche avec les mots clés suivants : mame nomdufichier.zip       
+Avec le nom indiqué dans le fichier vous pouvez rechercher les sets manquants sur différents moteurs de recherche avec les mots clés suivants : mame nomdufichier.zip      
+   
+Exemple : Il s agit du jeu Touch & Go (touchgo.zip) avec ces clones.
+```
+touchgo
+touchgoe
+touchgok
+touchgon
+```
+   
 Il y a fort à parier que vous tombiez sur des sites proposants les archives manquantes.   
 Récupérer les et placer dans un dossier nommé missing par exemple.   
 Une fois tous les sets manquants récupérés , ajouter le dossier dans la partie settings > add-path.
@@ -335,60 +360,6 @@ Relancer une nouvelle fois votre scan.
 
     
      
-###DatWorkshop Pro   
-    
-[DatworkShop Pro](http://www.emulab.it/dwp/DWP%202.3.0%20Setup.exe) est une interface graphique utilisant les utilitaires en ligne de commande [datutils, MAMEdiff de Logiqx](http://www.logiqx.com/Tools/). Il permet de gérer vos fichiers DATS mais aussi de travailler dessus pour les convertir en xml ou de créer un romset parent-only et autres.
-
-Tuto à faire 
-
-####Configuration datworkshop Pro avec clrmamepro   
-Menu Tools > Options > onglet Ext Tools   
-Indiquer le chemin de l'exécutalble de clrmamepro : cmpro64.exe   
-Cette configuration permet d'exporter votre fichier dat vers un nouveau profil de clrmamepro.   
-   
-Pour une meilleure confort de gestion de vos fichiers dat; je vous conseille de les placer dans le dossier du logiciel 7 `%programfiles%\Dat Workshop Pro\DatFiles`   
-   
-Les fichiers Dat apparaîtront directement dans l'interface du logiciel
-
-#### Dat Explorer   
-
-Permet d'importer votre fichier dat et de l’éditer.   
-1. Sélectionner votre fichier dat.   
-2. Cliquer sur le bouton dat explorer.   
-3. Dat info donne des renseignements sur l'auteur du fichier dat, la version de mame. Vous pouvez éditer ses informations en double cliquant sur les informations. Utile lorsque vous créez votre fichier dat personnalisé.   
-4. ressource set indique les listes des bios systèmes référencés par votre fichier Dat et qui logiquement doivent se trouver dans votre romset. N'hésitez pas à vérifier.   
-5. Gameset et description : liste des noms des sets (gameset) avec le nom du jeu (description).    
-6.Set info : donne des informations complètes sur le set (nom, description, éditeur, année de sortie du jeu, cloneof indique si le set est un clone d'un jeu; romof indique la rom parente; sampleof si il existe un sample audio pour le clone.   
-7. Liste du contenu du set du jeu.    
-    
-<a href="http://www.zimagez.com/zimage/datworkshopdatexplorer.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/datworkshopdatexplorer.png" alt="Visionner l'image" /></a>   
-      
-
-#### Custom DAT File   
-  
-1. Indiquer la source de votre fichier dat   
-2. Cliquer sur le bouton select all  
-3. Indiquer le destination de votre nouveau fichier dat.   
-4. Cocher les informations que vous ne souhaitez pas conservés, dans l'exemple je souhaite créer un fichier dat contenant uniquement les roms parentes sans les clones.   
-5. Cliquez sur le bouton create. Patientez. Une fois terminée; charger votre nouveau fichier dat et editer les informations (dat info).   
-   
-<a href="http://www.zimagez.com/zimage/customdatfile.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/customdatfile.png" alt="Visionner l'image" /></a>   
-   
-#### Wish list find file finder     
-    
-1. Charger le fichier dat précédemment créé (1)
-2. Charger le dossier source de vos roms (2)  
-3. Charger le dossier de destination pour vos roms(3)
-4. Dans la zone action il y a plusieurs possibilités :    (4)    
-a. scan source folder      
-b. scan dest folder   
-c. copy to destination   
-d. move to destination     
-Personnellement; j'ai choisi **copy to destination**.   
-5. Cliquer sur Start   (5)     
-    
-<a href="http://www.zimagez.com/zimage/wishlist.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/wishlist.png" alt="Visionner l'image" /></a>   
-
 
   
 
@@ -416,6 +387,6 @@ Vous remarquerez que seuls les clones sont sélectionnés
 Cliquez sur le bouton invert ; la sélection est inversée et maintenant les roms parentes sont sélectionnées      
 Cliquez sur le bouton export ; donner un nom à votre fichier dat (mame2003_parent_only)   
  
-Prochain tuto : romlister...  
+ 
 
 
