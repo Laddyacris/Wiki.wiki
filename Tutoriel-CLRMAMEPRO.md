@@ -11,8 +11,8 @@ L'idée créer des tutos clrmamepro en quelques clics :
 - [Vérifier son romset : scanner](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#fonction-scanner--v%C3%A9rification-de-votre-romset)
 - [Mise à jour de son romset : rebuild](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#fonction-rebuild--cr%C3%A9er-votre-romset)
 - [Séparer son romset en fonction d'un système (neogeo)](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#s%C3%A9parer-un-romset-en-fonction-de-son-syst%C3%A8me-bios)
-- [Créer un fichier dat à partir d'un dossier](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#cr%C3%A9er-votre-fichier-dat-)   
--[Mettre à jour votre romset]()
+- [Créer un fichier dat à partir d'un dossier](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#cr%C3%A9er-votre-fichier-dat-)      
+- [Mettre à jour votre romset](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO#mise-%C3%A0-jour-de-votre-romset)
     
 ### Définitions    
 - jeu (game) : indique le nom du jeu    
