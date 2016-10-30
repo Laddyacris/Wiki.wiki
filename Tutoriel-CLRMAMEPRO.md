@@ -247,6 +247,8 @@ Il vous suffit de créer un profil avec le fichier dat souhaité. Dans ce cas, m
 - add-path (dossier de destination)   
 - add samples-path (si vous le souhaitez)   
 - Cocher la case backup et indiquer un dossier de backup.  
+   
+
 ![clrmamepro Backup Folder](https://github.com/Laddyacris/Wiki/blob/master/ClrmamePro/backup_folders.png)
  
 - Bouton systems cocher auto-assign.  
@@ -280,10 +282,13 @@ A. Prérequis :
 - Faire une sauvegarde de vos romsets sur un disque dur externe, et toujours travailler sur une copie de votre romset à mettre à jour.   
    
 B. Configuration
-- rom-path (le dossier source de vos roms) (1)   
-- add-path (ajouter tous les dossiers de romsets que vous possèdez, plus il y en a mieux c'est. (2)   
-- sample-path (ajouter le dossier samples de vos romsets(optionnel car certains sets ont des samples manquants) (3)   
-- Configurer un dossier de backup (4)   
+- rom-path (le dossier source de vos roms   
+- add-path (ajouter tous les dossiers de romsets que vous possédez, plus il y en a mieux c'est
+- sample-path (ajouter le dossier samples de vos romsets(optionnel car certains sets ont des samples manquants)  
+- Configurer un dossier de backup.   
+   
+![clrmamepro Backup Folder](https://github.com/Laddyacris/Wiki/blob/master/ClrmamePro/backup_folders.png)   
+   
    
 C. Scanner votre romset   
 - Cocher les options suivantes comme sur la capture.  
@@ -328,7 +333,7 @@ touchgok
 touchgon
 ```
    
-Il y a fort à parier que vous tombiez sur des sites proposants les archives manquantes.   
+Il y a fort à parier que vous tombiez sur des sites proposant les archives manquantes.   
 Récupérer les et placer dans un dossier nommé missing par exemple.   
 Une fois tous les sets manquants récupérés , ajouter le dossier dans la partie settings > add-path.
 Relancer un scan. Si tout va bien vous aurez diminuer vos sets manquants.  
