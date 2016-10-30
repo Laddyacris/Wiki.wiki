@@ -355,21 +355,23 @@ missing rom: ab06-3.13b [size: 4096] [CRC32: e0b993ad]
 missing rom: ab07-3.15b [size: 4096] [CRC32: 91986594]
 ```
     
-Burger Time (Data East USA) : nom du set    
-[graphics issues, use parent romset!] : il s'agit d'un clone btime3.zip avec des problèmes graphiques, il est conseillé d'utiliser la rom parent btime.zip.   
-[folder: btime3 - parent: btime - size: 56kb] :  rappelez vous  plus haut je vous disais que les roms clone étaient toujours accompagnées d'un chiffre ou lettre.   
+- **Burger Time (Data East USA)** : nom du set    
+- **[graphics issues, use parent romset!]** : il s'agit d'un clone btime3.zip avec des problèmes graphiques, il est conseillé d'utiliser la rom parent btime.zip.   
+- **[folder: btime3 - parent: btime - size: 56kb]** :  rappelez vous  plus haut je vous disais que les roms clone étaient toujours accompagnées d'un chiffre ou lettre.   
 Ici il s'agit d un clone btime3.zip. et sa rom parente est btime.zip
 
 
-missing rom: ab03-3.6b : information sur le fichier (rom) manquant dans l'archive   
-[size: 2048] [CRC32: f699d797] : information sur la taille/poids de ce fichier avec la signature CRC pour identifier.   
-En utilisant les informations suivantes dans votre moteur de recherche préféré : ab03-3.6b CRC32: f699d797   
+- **missing rom: ab03-3.6b** : information sur le fichier (rom) manquant dans l'archive   
+- **[size: 2048] [CRC32: f699d797]** : information sur la taille/poids de ce fichier avec la signature CRC pour identifier.   
+   
+   
+En utilisant les informations suivantes dans votre moteur de recherche préféré : **ab03-3.6b CRC32: f699d797**   
 Il est fort possible que vous trouviez votre rom manquante, il suffit de refaire la recherche sur les autres fichiers. Ils peuvent ou non être contenu déjà dans l'archive récupérée.
 Récupérer vos fichiers manquants que vous placerez dans un dossier missing comme précédemment.  
-Une fois terminée , ne pas oublier d'ajouter le dossier dans settings > add-path.  
+Une fois terminée , ne pas oublier d'ajouter le dossier dans **settings > add-path**.  
 Relancer une nouvelle fois votre scan.   
    
-Pour obtenir un fichier contenant les roms manquantes, il suffit dans la fenêtre Set information de faire un clic droit sur celle-ci et de choisir Copy to Clipboard > all list sets messages.
+Pour obtenir un fichier contenant les roms manquantes, il suffit dans la fenêtre Set information de faire un clic droit sur celle-ci et de choisir **Copy to Clipboard > all list sets messages**.
 Ouvrir le bloc-note et coller le résultat.
 
    
@@ -379,6 +381,8 @@ Note :
 déplacer `https://github.com/recalbox/recalbox-buildroot/blob/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/FBA_libretro_NEOGEO_only.dat`   
 dans le dossier `/recalbox/share_int/roms/neogeo/date file/FBA_libretro_NEOGEO_only.dat`
 et ajouter celle de mame2003 neogeo.   
+  
+Réaliser Une PR avec les dats manquants.  
 
 
 Remerciements : 
