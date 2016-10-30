@@ -369,7 +369,11 @@ En utilisant les informations suivantes dans votre moteur de recherche préfér�
 Il est fort possible que vous trouviez votre rom manquante, il suffit de refaire la recherche sur les autres fichiers. Ils peuvent ou non être contenu déjà dans l'archive récupérée.
 Récupérer vos fichiers manquants que vous placerez dans un dossier missing comme précédemment.  
 Une fois terminée , ne pas oublier d'ajouter le dossier dans **settings > add-path**.  
-Relancer une nouvelle fois votre scan.   
+Relancer une nouvelle fois votre scan autant de fois que vous voulez.   
+   
+A la fin vous devez obtenir ceci :   
+   
+ ![romset complete](https://github.com/Laddyacris/Wiki/blob/master/ClrmamePro/romsetcomplet.png)
    
 Pour obtenir un fichier contenant les roms manquantes, il suffit dans la fenêtre Set information de faire un clic droit sur celle-ci et de choisir **Copy to Clipboard > all list sets messages**.
 Ouvrir le bloc-note et coller le résultat.
