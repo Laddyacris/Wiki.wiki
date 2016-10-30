@@ -305,8 +305,12 @@ Je vous laisse relire les définitions plus haut.
 ![Satistic](https://github.com/Laddyacris/Wiki/blob/022989684367a1ded99955c03593d44531fc60f9/ClrmamePro/satistic.png)   
    
 
-Valider par Ok pour fermer la fenêtre, oui mais quelles sont les sets manquants.   
-Il suffit de cliquer sur le bouton **Miss list** qui vous indiquera les sets manquants.   
+Valider par Ok pour fermer la fenêtre, oui mais quelles sont les sets manquants.    
+  
+Dans set information vous avez la liste des sets et roms manquantes.
+
+![set information](https://github.com/Laddyacris/Wiki/blob/master/ClrmamePro/Scan%20Results.png)
+Pour obtenir une liste des sets manquants, il suffit de cliquer sur le bouton **Miss list** qui vous indiquera les sets manquants.   
     
 ![missing list](https://github.com/Laddyacris/Wiki/blob/master/ClrmamePro/misslist.png)
 
