@@ -152,7 +152,7 @@ Il existe 3 méthodes de répartition de roms pour gérer ces différentes versi
 Source [tuto Clrmamepro en fr détaillé](http://clrmamepro.free.fr/merger.php)
 
 
-###Configuration CLRMAMEPRO
+##Configuration CLRMAMEPRO
 
 ![clrmamepro](https://github.com/Laddyacris/Wiki/blob/022989684367a1ded99955c03593d44531fc60f9/ClrmamePro/clrmamepro.png)
 
@@ -174,7 +174,7 @@ Configuration **ROM-PATH** (1) qui indique le chemin vers la source de vos roms.
 Cliquer sur le bouton **ADD** (2).    
 Une fois fait cliquez sur **Set as def** (3)  Valider par ok   
    
-![scanner](https://github.com/Laddyacris/Wiki/blob/022989684367a1ded99955c03593d44531fc60f9/ClrmamePro/Scanner_.png)
+![ClrmamePro - settings](https://github.com/Laddyacris/Wiki/blob/master/ClrmamePro/Settings.png)
 
 Configuration de ADD-PATH qui indique la dossier de destination de vos roms.
 Cliquer sur le bouton **ADD**.
@@ -199,9 +199,14 @@ Note : vous pouvez ajouter d'autres chemins vers les dossiers samples par exempl
    
 Conseil : travailler toujours sur un copie de votre romset avant d'utiliser ce logiciel.   
 
-Exemple avec Mslug3 - à faire   
-   
-En admettant que vous ayez récupérer un romset **non-merged** c'est à dire qu'il contient les roms parents avec les roms clones.
+Exemple avec Mslug3    ^
+```
+mslug3.zip rom parent
+mslug3b6.zip clone de mslug3.zip
+mslug3h.zip clone de mslug3.zip
+mslug3v.zip clone de mslug3.zip
+```   
+En admettant que vous ayez récupérer un romset **non-merged** c'est à dire qu'il contient les roms parents avec les roms clones. La fonction rebuild permet de changer le "mode" de votre romset. C'est à dire passer d'un romset non-merged à un romset merge ou split et vise et versa.
 
 1. Cliquer sur le bouton scanner, Décocher samples, chd, et choisir Non-Merged Set, fermer la fenêtre en cliquant sur le croix en haut à droite.     
 <a href="http://www.zimagez.com/zimage/scanner9.php" target="_blank" title="scanner"><img src="http://www.zimagez.com/miniature/scanner9.png" alt="scanner" /></a> 
@@ -213,7 +218,7 @@ Cliquer sur le bouton Rebuid.
 ![clrmamepro-rebuild](https://github.com/Laddyacris/Wiki/blob/master/ClrmamePro/Rebuilder_.png)  
 Patientez ça peut être long.  
    
-### Séparer un romset en fonction de son système (bios) à partir d'un romset complet 
+## Séparer un romset en fonction de son système (bios) à partir d'un romset complet 
    
 Dans recalboxOS, nous avons séparé les roms arcade en 3 groupes : mame, fba_libretro et neogeo.   
         
@@ -227,29 +232,27 @@ Le nombre de systèmes peut varier en fonction du fichier dat que vous avez char
 1. Cliquer sur le bouton AutoAssign - les systèmes sont assignés vers votre dossier de roms.   
 2. Cliquer sur le bouton None, ça désélectionne tous les systèmes   
 3. Cocher uniquement la case [Bios]Neo geo et choisir un dossier pour neogeo.   
+4. Dans la zone Move Set to, indiquer un dossier pour vos roms neogeo.   
    
 ![](https://github.com/Laddyacris/Wiki/blob/master/ClrmamePro/Systems%20%26%20assigned%20System-Default-Paths.png)
 
-1. Choisir Non-Merged set
-2. Dans la zone Move Set to, indiquer un dossier pour vos roms neogeo.
+
   
 Vérifier votre dossier.   
     
-###Séparer un romset contenu les roms parents uniquement.   
+##Séparer un romset complet pour obtenir les roms parents uniquement.   
    
 Il vous suffit de créer un profil avec le fichier dat souhaité. Dans ce cas, mame2003_parent_only.dat (avec ou sans neogeo à vous de voir) .   
 - rom-path (dossier contenant toutes vos roms)   
 - add-path (dossier de destination)   
 - add samples-path (si vous le souhaitez)   
-- Cocher la case backup et indiquer un dossier de backup.   
+- Cocher la case backup et indiquer un dossier de backup.  
+![clrmamepro Backup Folder](https://github.com/Laddyacris/Wiki/blob/master/ClrmamePro/backup_folders.png)
+ 
 - Bouton systems cocher auto-assign.  
    
 Une fois fait, cliquer sur scan. Et voila, consulter votre dossier source (rom-path) vous verrez que les roms non indiqués dans votre fichier dat, ont été déplacé dans votre dossier backup.   
-    
-
-
-          
-
+   
  
 ### Créer votre fichier dat :    
    
@@ -267,7 +270,7 @@ Exemple : mame0.78_neogeo_only.dat
     
 ![dir2dat clrmamepro](https://github.com/Laddyacris/Wiki/blob/master/ClrmamePro/Dir2Dat.png)
 
-###Mise à jour de votre romset.   
+##Mise à jour de votre romset.   
     
 A. Prérequis :   
 - Avoir de multiples versions de romsets complets arcade  
@@ -349,18 +352,18 @@ Burger Time (Data East USA) : nom du set
 Ici il s'agit d un clone btime3.zip. et sa rom parente est btime.zip
 
 
-missing rom: ab03-3.6b : information sur le fichier (rom) manquant dans l'archive
+missing rom: ab03-3.6b : information sur le fichier (rom) manquant dans l'archive   
 [size: 2048] [CRC32: f699d797] : information sur la taille/poids de ce fichier avec la signature CRC pour identifier.   
 En utilisant les informations suivantes dans votre moteur de recherche préféré : ab03-3.6b CRC32: f699d797   
 Il est fort possible que vous trouviez votre rom manquante, il suffit de refaire la recherche sur les autres fichiers. Ils peuvent ou non être contenu déjà dans l'archive récupérée.
 Récupérer vos fichiers manquants que vous placerez dans un dossier missing comme précédemment.  
 Une fois terminée , ne pas oublier d'ajouter le dossier dans settings > add-path.  
-Relancer une nouvelle fois votre scan.
-    
+Relancer une nouvelle fois votre scan.   
+   
+Pour obtenir un fichier contenant les roms manquantes, il suffit dans la fenêtre Set information de faire un clic droit sur celle-ci et de choisir Copy to Clipboard > all list sets messages.
+Ouvrir le bloc-note et coller le résultat.
 
-    
-     
-
+   
   
 
 Note :    
