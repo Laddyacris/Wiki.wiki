@@ -1,10 +1,13 @@
 Le saviez-vous ?
 Avec notepad++ il est possible de configurer un ftp et une console pour accéder à votre recalbox.   
    
-###nppFtp plugin   
-    
+###notepad++   
+   
 - Télécharger [notepad++](https://notepad-plus-plus.org/download/v7.1.html) et installer notepad++   
 - Ouvrir notepad++.   
+   
+###nppFtp plugin   
+    
 - Menu Compléments > Plugin manager    
 - Il va charger les plugins disponible.   
 - Dans liste chercher nppftp cocher la case et cliquer sur le bouton install.   
