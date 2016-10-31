@@ -251,7 +251,7 @@ Il vous suffit de créer un profil avec le fichier dat souhaité. Dans ce cas, m
 
 ![clrmamepro Backup Folder](https://github.com/Laddyacris/Wiki/blob/master/ClrmamePro/backup_folders.png)
  
-- Bouton systems cocher auto-assign.  
+- Cliquer sur le bouton systems et cliquer sur le bouton Auto-assign.  
    
 Une fois fait, cliquer sur scan. Et voila, consulter votre dossier source (rom-path) vous verrez que les roms non indiqués dans votre fichier dat, ont été déplacé dans votre dossier backup.   
    
