@@ -3,7 +3,7 @@ Avec notepad++ il est possible de configurer un ftp et une console pour accéder
    
 ###nppFtp plugin   
     
-- Télécharger notepad++ et installer notepad++   
+- Télécharger [notepad++](https://notepad-plus-plus.org/download/v7.1.html) et installer notepad++   
 - Ouvrir notepad++.   
 - Menu Compléments > Plugin manager    
 - Il va charger les plugins disponible.   
