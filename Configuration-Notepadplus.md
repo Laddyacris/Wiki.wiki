@@ -43,10 +43,11 @@ Voici ce que l'on peut obtenir
    
 ![nppConsole nppFtp](https://github.com/Laddyacris/Wiki/blob/master/notepad%2B%2B/nppconsole_nppftp.png)
 
-### Bonus  markdownoloration syntaxique dans notepad++  
+### Bonus  markdown coloration syntaxique dans notepad++   
+     
 Le langage markdown est celui de github, si comme moi vous rédiger quelques tutoriels pour recalbox sur le wiki de github.
-Ce module de langue peut vous intéresser.
-
+Ce module de langue peut vous intéresser.   
+   
 - Télécharger l'un des fichiers xml sur le github [markdown](https://github.com/Edditoria/markdown_npp_zenburn)  
   - Zenburn Theme : userDefineLang_markdown_zenburn.xml
   - Default Theme : userDefineLang_markdown.xml
