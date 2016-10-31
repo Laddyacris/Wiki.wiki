@@ -12,12 +12,13 @@ Avec notepad++ il est possible de configurer un ftp et une console pour accéder
 - Aller dans le menu Compléments > nppFtp > show nppFTP    
 - La fenêtre nppFTP s'affiche à droite.   
 - Cliquer sur l'icone settings > Profile Settings    
-- Cliquer sur Add New et entrer les différentes informations de connexion de votre recalbox    
+- Cliquer sur Add New et entrer les différentes informations de connexion de votre recalbox   
+![Profile settings nppFTP](https://github.com/Laddyacris/Wiki/blob/master/notepad%2B%2B/Profile%20settings.png)   
 Pour comprendre les différentes icones de nppFTP, je vous laisse le soin de lire ce [tutoriel complet](http://nliautaud.fr/wiki/articles/notepadpp/plugins/nppftp)   
 
 ### nppConsole plugin   
    
-- Télécharger nppConsole
+- Télécharger [nppConsole](https://sourceforge.net/projects/nppconsole/)
 - Décompresser l'archive et place le fichier NppConsole.dll       
 - Placer le fichier dans %programfiles%\Notepad++\plugins   
 
@@ -32,5 +33,9 @@ Pourquoi dans le dossier notepad++, parce que la console s'ouvre à la racine de
   
 ###Utilisation de la console nppConsole   
    
-- Menu Compléments > nppConsole > Show nppConsole (elle apparait en bas)   
+- Menu Compléments > nppConsole > Show nppConsole (elle apparaît en bas)   
 - Saisir cette ligne de commande : `ansicon.exe plink.exe -ssh root@recalbox -pw recalboxroot`   
+   
+Voici ce que l'on peut obtenir    
+   
+![nppConsole nppFtp](https://github.com/Laddyacris/Wiki/blob/master/notepad%2B%2B/nppconsole_nppftp.png)
