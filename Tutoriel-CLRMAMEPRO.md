@@ -409,8 +409,10 @@ Cliquez sur le bouton invert ; la sélection est inversée et maintenant les rom
 Cliquez sur le bouton export ; donner un nom à votre fichier dat (mame2003_parent_only)   
  
  
-### [WIP] Télécharger les fichiers dat à partir de clrmamepro   
+### [WIP] Télécharger les fichiers dat à partir de clrmamepro : www Mode     
    
+WWW Mode est un gestionnaire de téléchargements de fichiers dat. 
+
 - Ouvrir le logiciel clrmamepro
 - Non obligatoire mais vous pouvez déjà créer votre dossier pour un profil (exemple : mame 2003) en faisant un clic droit sur [PROFILES] > Create folder.  
 - Cliquer sur le bouton WWW Mode   
