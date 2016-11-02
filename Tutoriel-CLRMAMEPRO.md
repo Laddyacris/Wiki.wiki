@@ -409,5 +409,20 @@ Cliquez sur le bouton invert ; la sélection est inversée et maintenant les rom
 Cliquez sur le bouton export ; donner un nom à votre fichier dat (mame2003_parent_only)   
  
  
+### Télécharger les fichiers dat à partir de clrmamepro   
+   
+- Ouvrir le logiciel clrmamepro
+- Non obligatoire mais vous pouvez déjà créer votre dossier pour un profil (exemple : mame 2003) en faisant un clic droit sur [PROFILES] > Create folder.  
+- Cliquer sur le bouton WWW Mode   
+- Cliquer sur le bouton Add Site...   
+  - URL of Dat : mamedl.esy.es/dats/cmdats/MAME_list.zip   
+  - Site Alias : Recalbox (par exemple)   
+- Valider par OK   
+Vous obtenez une liste de différentes fichiers dats disponibles.   
+- Clic droit sur le fichier, choisir Download File ou double clic sur le fichier.
+- Vous pouvez créer un dossier ou non en cliquant sur Create Dir si vous ne l'avez pas fait avant.   
+- Sélectionner votre dossier puis cliquer sur OK.  
+- Cliquer sur oui pour ouvrir le profil avec le fichier dat fraichement téléchargé.   
+- Cliquer sur Default Passer à la configuration (settings) de votre profil.   
 
 
