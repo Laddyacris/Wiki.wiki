@@ -245,7 +245,7 @@ Vérifier votre dossier.
    
 Il vous suffit de créer un profil avec le fichier dat souhaité. Dans ce cas, mame2003_parent_only.dat (avec ou sans neogeo à vous de voir) .   
 - rom-path (dossier contenant toutes vos roms)   
-- add-path (dossier de destination)   
+- add-path (dossier de destination)(non obligatoire dans ce cas)   
 - add samples-path (si vous le souhaitez)   
 - Cocher la case MAKE backups To Folder et indiquer un dossier de backup.  
    
