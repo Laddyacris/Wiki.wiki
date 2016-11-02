@@ -427,6 +427,6 @@ Vous obtenez une liste de différentes fichiers dats disponibles.
 - Cliquer sur oui pour ouvrir le profil avec le fichier dat fraichement téléchargé.   
 - Cliquer sur Default Passer à la configuration (settings) de votre profil.   
    
-NB : l'archive va être complétée et changer de noms ensuite.
+NB for me: l'archive va être complétée et changer de noms ensuite.
 
 
