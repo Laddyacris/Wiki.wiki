@@ -253,8 +253,15 @@ Il vous suffit de créer un profil avec le fichier dat souhaité. Dans ce cas, m
 ![clrmamepro Backup Folder](https://github.com/Laddyacris/Wiki/blob/master/ClrmamePro/backup_folders.png)
  
 - Cliquer sur le bouton systems et cliquer sur le bouton Auto-assign.  
-   
-Une fois fait, cliquer sur scan. Et voila, consulter votre dossier source (rom-path) vous verrez que les roms non indiqués dans votre fichier dat, ont été déplacé dans votre dossier backup.   
+- Cocher dans la partie <check fix> l'ensemble des cases.   
+- Pour accélérer le scan, décocher la case Ask before Fixing
+- Une fois fait, cliquer sur scan.   
+- Cliquer sur OK ALL si la question est posée pendant le scan.   
+
+Et voila, consulter votre dossier source (rom-path) vous verrez que les roms non indiqués dans votre fichier dat, ont été déplacé dans votre dossier backup.   
+Le dossier backup contient : 
+- à sa racine les roms modifiées par le scan qui n'étaient pas inscrites dans le fichier dat, et    
+- un sous-répertoire nommé _unknown avec les roms non modifiées par le scan qui n'étaient pas inscrites dans le fichier dat.
    
  
 ### Créer votre fichier dat :    
