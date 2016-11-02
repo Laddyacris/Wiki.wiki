@@ -255,7 +255,7 @@ Il vous suffit de créer un profil avec le fichier dat souhaité. Dans ce cas, m
 
 - Utiliser la fonction Scanner et configurer comme suit :  
   - Cliquer sur le bouton systems et cliquer sur le bouton Auto-assign.   
-  - Cocher dans la partie <check fix> l'ensemble des cases.   
+  - Cocher dans la partie check fix l'ensemble des cases.   
   - Pour accélérer le scan, décocher la case Ask before Fixing
   - Une fois fait, cliquer sur scan.   
   - Cliquer sur OK ALL si la question est posée pendant le scan.   
