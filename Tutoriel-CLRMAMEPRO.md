@@ -409,7 +409,7 @@ Cliquez sur le bouton invert ; la sélection est inversée et maintenant les rom
 Cliquez sur le bouton export ; donner un nom à votre fichier dat (mame2003_parent_only)   
  
  
-### Télécharger les fichiers dat à partir de clrmamepro   
+### [WIP] Télécharger les fichiers dat à partir de clrmamepro   
    
 - Ouvrir le logiciel clrmamepro
 - Non obligatoire mais vous pouvez déjà créer votre dossier pour un profil (exemple : mame 2003) en faisant un clic droit sur [PROFILES] > Create folder.  
@@ -424,5 +424,7 @@ Vous obtenez une liste de différentes fichiers dats disponibles.
 - Sélectionner votre dossier puis cliquer sur OK.  
 - Cliquer sur oui pour ouvrir le profil avec le fichier dat fraichement téléchargé.   
 - Cliquer sur Default Passer à la configuration (settings) de votre profil.   
+   
+NB : l'archive va être complétée et changer de noms ensuite.
 
 
