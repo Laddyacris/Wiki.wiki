@@ -20,7 +20,11 @@ Vous trouverez ici dans tutoriels en cours de rédaction pour recalboxOS.
 - [Activer unibios](https://github.com/Laddyacris/Wiki/wiki/FBA-Libretro---Neogeo)     
      
 ###Moonlight   
-- [steam](https://github.com/Laddyacris/Wiki/wiki/Moonlight---Gamestream---Steam)   
+- [steam](https://github.com/Laddyacris/Wiki/wiki/Moonlight---Gamestream---Steam)  
+
+###PPSSPP
+- [Optimisation | Optimisation]
+- [Rotation | rotation] 
    
 ###Publier   
 - [retroachievements](https://github.com/Laddyacris/Wiki/wiki/RetroAchievements)
