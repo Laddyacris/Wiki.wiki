@@ -4,9 +4,9 @@ Vous trouverez ici dans tutoriels en cours de rédaction pour recalboxOS.
  
 ## WIP  
 
-##Arcades   
+## Arcades   
     
-###Clrmamepro   
+### Clrmamepro   
 - [tutoriel](https://github.com/Laddyacris/Wiki/wiki/Tutoriel-CLRMAMEPRO)   
    
 ###MAME
