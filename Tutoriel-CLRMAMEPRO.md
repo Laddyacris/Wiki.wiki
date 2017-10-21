@@ -114,7 +114,7 @@ Source : [mamedb.com](http://www.mamedb.com/category/BIOS?start=20)
 C'est un logiciel qui vous permet de vérifier, reconstruire vos romsets arcade en fonction d'un fichier  d'information au format xml ou dat.   
    
     
-###ClrmamePro : Installation
+### ClrmamePro : Installation
 1. Télécharger ClrmamePro pour <a href="http://mamedev.emulab.it/clrmamepro/#downloads">windows</a> ou pour <a href="http://www.emulab.it/">MacOS</a>, utiliser [Wine](https://doc.ubuntu-fr.org/wine).   
 Info : le fichier zip est une version portable.   
 2. Installer le.
@@ -123,7 +123,7 @@ Info : le fichier zip est une version portable.
     
 /!\Astuce : Sous Windows, rendez vous sur l’exécutable cmpro64.exe ou cmpro32.exe , puis clic droit , choisir propriétés et aller dans l'onglet compatibilité puis cocher la case Exécuter en tant qu'administrateur. Valider par Ok. Le programme s’exécutera toujours en administrateur maintenant.
     
-##Roms parentes et roms clone.
+## Roms parentes et roms clone.
 Il existe des jeux de "2 formats" différents que l'on appelle rom parente et rom clone.
 Un rom clone a besoin de la rom parent pour fonctionner.
 
@@ -153,7 +153,7 @@ Il existe 3 méthodes de répartition de roms pour gérer ces différentes versi
 Source [tuto Clrmamepro en fr détaillé](http://clrmamepro.free.fr/merger.php)
 
 
-##Configuration CLRMAMEPRO
+## Configuration CLRMAMEPRO
 
 ![clrmamepro](https://github.com/Laddyacris/Wiki/blob/022989684367a1ded99955c03593d44531fc60f9/ClrmamePro/clrmamepro.png)
 
@@ -186,7 +186,7 @@ Ferme la fenêtre.
    
 Note : vous pouvez ajouter d'autres chemins vers les dossiers samples par exemple.
 
-###Fonction Scanner : Vérification de votre romset.   
+### Fonction Scanner : Vérification de votre romset.   
     
 1. Cliquer sur le bouton Scanner 
 2. Cocher set, roms, et samples si vous avez configurer les chemins (1)
@@ -196,7 +196,7 @@ Note : vous pouvez ajouter d'autres chemins vers les dossiers samples par exempl
 ![scanner-Clrmamepro](https://github.com/Laddyacris/Wiki/blob/022989684367a1ded99955c03593d44531fc60f9/ClrmamePro/Scanner_.png)
    
 
-###Fonction Rebuild : créer votre romset.
+### Fonction Rebuild : créer votre romset.
    
 Conseil : travailler toujours sur un copie de votre romset avant d'utiliser ce logiciel.   
 
@@ -241,7 +241,7 @@ Le nombre de systèmes peut varier en fonction du fichier dat que vous avez char
   
 Vérifier votre dossier.   
     
-##Séparer un romset complet pour obtenir les roms parents uniquement.   
+## Séparer un romset complet pour obtenir les roms parents uniquement.   
    
 Il vous suffit de créer un profil avec le fichier dat souhaité. Dans ce cas, mame2003_parent_only.dat (avec ou sans neogeo à vous de voir) .   
 - rom-path (dossier contenant toutes vos roms)   
