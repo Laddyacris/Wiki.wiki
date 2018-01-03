@@ -59,7 +59,9 @@ mettre exemple moins long.
 ```   
 
 
-###Tableau des versions disponibles sur Recalbox manque la version de RPI j'ai pas parlé de imame4all et piFBA.  
+### Tableau des versions disponibles sur Recalbox
+
+manque la version de RPI j'ai pas parlé de imame4all et piFBA.  
 
 | Version | Emulateur | Core | Dat Files | Path | Bios | Compatibility list |
 | :--------------: | :--------------: | :--------------: |:--------------: |:--------------: |:--------------: |:--------------: |
