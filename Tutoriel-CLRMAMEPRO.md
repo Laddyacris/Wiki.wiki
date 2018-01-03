@@ -77,7 +77,8 @@ manque la version de RPI j'ai pas parlé de imame4all et piFBA.
 /!\ Une rom arcade au format zip ne doit jamais être décompressé ou renommé. /!\     
 Note : D'autres fichiers DATs sont disponible sur ce [site progretto-SNAPS Dats](http://www.progettosnaps.net/dats/) .   
 
-###Les bios en arcade :    
+### Les bios en arcade
+
 Si vous avez récupérer votre romset, les bios pour certains éditeurs de jeux sont disponibles dans celui-ci.
 Voici la liste des bios présents dans votre romset qui sont nécessaire au fonctionnement de certaines roms.
 
@@ -112,11 +113,12 @@ Voici la liste des bios présents dans votre romset qui sont nécessaire au fonc
 Source : [mamedb.com](http://www.mamedb.com/category/BIOS?start=20)   
 **en gras : les bios obligatoires à avoir**   
    
-###ClrmamePro :   
+### ClrmamePro
+
 C'est un logiciel qui vous permet de vérifier, reconstruire vos romsets arcade en fonction d'un fichier  d'information au format xml ou dat.   
-   
-    
-### ClrmamePro : Installation
+
+**Installation**
+
 1. Télécharger ClrmamePro pour <a href="http://mamedev.emulab.it/clrmamepro/#downloads">windows</a> ou pour <a href="http://www.emulab.it/">MacOS</a>, utiliser [Wine](https://doc.ubuntu-fr.org/wine).   
 Info : le fichier zip est une version portable.   
 2. Installer le.
@@ -283,7 +285,7 @@ Exemple : mame0.78_neogeo_only.dat
     
 ![dir2dat clrmamepro](https://github.com/Laddyacris/Wiki/blob/master/ClrmamePro/Dir2Dat.png)
 
-##Mise à jour de votre romset.   
+## Mise à jour de votre romset.   
     
 A. Prérequis :   
 - Avoir de multiples versions de romsets complets arcade  
@@ -406,7 +408,7 @@ Consulter :
 
 
 
-###Travaux : Option set informations    
+### Travaux : Option set informations    
 Après configuration de clrmamepro, lancer le scan de votre romset.   
 Une fenêtre nommé set information apparaît.   
 Cliquer sur le bouton set information   
