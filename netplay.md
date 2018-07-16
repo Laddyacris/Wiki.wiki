@@ -1,0 +1,63 @@
+### Netplay
+
+Apparu dans la version 2018.06.27 de recalbox.   
+Le netplay est une fonctionnalité de retroarch, il ne sera donc disponible uniquement pour les cores libretro.
+Les émulateurs standalones ne sont pas compatibles : Dreamcast, Moonlight, N64 mupen64plus, Amiga. 
+
+### Bien commencer   
+
+- Utilisation des fullromsets no-intro pour consoles conseillés   
+  - Définition no-intro :    
+
+### Trier les romsets   
+
+- Trier vos romsets inutiles de conserver la même version d'un même dans différentes langues
+  - Utilisation de logiciel de tri :   
+    - Universal Cleaner
+    - Trier manuellement
+    - xxxxxx  
+
+### Vérifier vos romsets à l'aide d'un fichier dat.
+
+- Romulus
+- Clrmamapro
+- Romxxxx
+
+### Scraper vos romsets 
+- Scrapper vos roms avec des logiciels dédiés : 
+   - Skraper compatible windows/Linux et bientôt Mac.
+     - Conseil : conserver de le plus d'information dans le titre de vos jeux (Metadata exemple : Hack Region traduction )   
+   - Universal XML Screenscraper compatible windows
+   - Scrapper avec l'outil à intégrer de recalbox.
+
+### Hasher vos roms
+
+Le HASH est une empreinte numérique unique pour une meilleure reconnaissance lors du choix d’une partie.  
+- Menu Emulationsation >  Options des jeux / Options netplay > HASH   
+
+### Compatibilité Netplay :  
+  
+- Arcades : 
+  - Fba_libretro
+  - mame 2003
+  - neogeo 
+
+- Consoles : 
+  - mastersystem
+  - megadrive
+  - nes
+  - pcengine 
+  - sega32x
+  - sg1000 
+  - supergrafx
+
+### Netplay Non compatible   
+   
+- Consoles :   
+   - gb/gba/gbc/px/n64
+
+- Emulateurs standalones :   
+  - reicast,N64 MupenPlus, Amiga.
+
+
+
