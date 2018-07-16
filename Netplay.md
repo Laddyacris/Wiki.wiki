@@ -65,5 +65,10 @@ Le HASH est une empreinte numérique unique pour une meilleure reconnaissance lo
 - Emulateurs standalones :   
   - reicast,N64 MupenPlus, Amiga.
 
+### Rejoindre : 
+ - Le forum recalbox
+ - Le discord netplay
 
+### Tutoriels : 
+- [Tutoriel Netplay](https://www.youtube.com/watch?v=cC8_64SiE_0&index=20&list=PL2oNQ0AT7fx2ExiSNrfHUzga5GnogI4sh)
 
