@@ -15,7 +15,7 @@ Les émulateurs standalones ne sont pas compatibles : Dreamcast, Moonlight, N64 
   - Utilisation de logiciel de tri :   
     - [Universal Rom Cleaner](https://github.com/Universal-Rom-Tools/Universal-ROM-Cleaner/releases)
     - Trier manuellement
-    - xxxxxx  
+    - Trier avec clrmamepro ou RomCenter 
 
 ### Vérifier vos romsets à l'aide d'un fichier dat.
 
