@@ -67,20 +67,25 @@ Le HASH est une empreinte numérique unique pour une meilleure reconnaissance lo
 - Lynx
 - VirtualBoy
 - Sinclair - ZX 81
+- Neo Geo Pocket / COLOR
 
 ### Netplay Non compatible   
    
 - Consoles :   
-   - gb/gba/gbc/px/n64/psp/prboom/nxengine/scummvm/dosbox
+   - gb/gba/gbc/psx/n64/psp/prboom/nxengine/scummvm/dosbox/3DS
    - atari7800/atarist/amstradCPC(Caprice)/vectrex/game and Watch/odyssey/ZSpectrum/ 
 
 - Emulateurs standalones :   
   - reicast,N64 MupenPlus, Amiga.
 
 ### Rejoindre : 
- - Le forum recalbox
+ - [Le forum recalbox](https://forum.recalbox.com/)
  - Le discord netplay
 
 ### Tutoriels : 
 - [Tutoriel Netplay](https://www.youtube.com/watch?v=cC8_64SiE_0&index=20&list=PL2oNQ0AT7fx2ExiSNrfHUzga5GnogI4sh)
 
+### Sources :    
+- [Docs Core Libretro](https://docs.libretro.com/)
+- [Tech Netplay](https://docs.libretro.com/tech/netplay/)
+- [F.A.Q Netplay](https://docs.libretro.com/guides/netplay-faq/)
