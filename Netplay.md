@@ -60,10 +60,18 @@ Le HASH est une empreinte numérique unique pour une meilleure reconnaissance lo
   - sg1000 
   - supergrafx
 
+### Netplay requis test de la part de la communauté
+
+- Atari 2006
+- Thomson 08
+- Lynx
+- VirtualBoy
+
 ### Netplay Non compatible   
    
 - Consoles :   
-   - gb/gba/gbc/px/n64
+   - gb/gba/gbc/px/n64/psp/prboom/nxengine/scummvm/dosbox
+   - atari7800/atarist/amstradCPC(Caprice)/vectrex/game and Watch/odyssey/ZSpectrum/ 
 
 - Emulateurs standalones :   
   - reicast,N64 MupenPlus, Amiga.
