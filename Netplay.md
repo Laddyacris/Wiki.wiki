@@ -12,10 +12,13 @@ Les émulateurs standalones ne sont pas compatibles : Dreamcast, Moonlight, N64 
 ### Trier les romsets   
 
 - Trier vos romsets inutiles de conserver la même version d'un même dans différentes langues
+
   - Utilisation de logiciel de tri :   
     - [Universal Rom Cleaner](https://github.com/Universal-Rom-Tools/Universal-ROM-Cleaner/releases)
     - Trier manuellement
-    - Trier avec clrmamepro ou RomCenter 
+    - Trier avec clrmamepro ou RomCenter à l'aide d'un fichier dat   
+   
+Note : certains roms USA sont requises pour valider les retroachievements.   
 
 ### Vérifier vos romsets à l'aide d'un fichier dat.
 
