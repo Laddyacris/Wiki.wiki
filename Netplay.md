@@ -13,7 +13,7 @@ Les émulateurs standalones ne sont pas compatibles : Dreamcast, Moonlight, N64 
 
 - Trier vos romsets inutiles de conserver la même version d'un même dans différentes langues
   - Utilisation de logiciel de tri :   
-    - Universal Cleaner
+    - [Universal Rom Cleaner](https://github.com/Universal-Rom-Tools/Universal-ROM-Cleaner/releases)
     - Trier manuellement
     - xxxxxx  
 
@@ -22,17 +22,17 @@ Les émulateurs standalones ne sont pas compatibles : Dreamcast, Moonlight, N64 
 - Fichiers dat
   - Télécharger les fichiers dat de votre console sur : datomatic.no-intro.org
 
-- Logiciels :   
-  - Romulus
-  - Clrmamapro
-  - Romxxxx
+- Logiciels d'audit :   
+  - [Romulus Rom Manager](http://romulus.net63.net/#downloads)
+  - [Clrmamepro](https://mamedev.emulab.it/clrmamepro/)
+  - [RomCenter](http://www.romcenter.com/)
 
 ### Scraper vos romsets 
 
 - Scrapper vos roms avec des logiciels dédiés : 
  Conserver  plus d'information dans le titre de vos jeux (Metadata exemple : Hack Region traduction )
-   - Skraper compatible windows/Linux et bientôt Mac.   
-   - Universal XML Screenscraper compatible windows
+   - [Skraper](https://www.skraper.net/) compatible windows/Linux et bientôt Mac.   
+   - [Universal XML Scraper](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper) compatible windows
    - Scrapper avec l'outil à intégrer de recalbox.
 
 ### Hasher vos roms
