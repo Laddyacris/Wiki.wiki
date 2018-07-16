@@ -32,7 +32,7 @@ Les émulateurs standalones ne sont pas compatibles : Dreamcast, Moonlight, N64 
 - Scrapper vos roms avec des logiciels dédiés : 
  Conserver  plus d'information dans le titre de vos jeux (Metadata exemple : Hack Region traduction )
    - [Skraper](https://www.skraper.net/) compatible windows/Linux et bientôt Mac.   
-   - [Universal XML Scraper](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper) compatible windows
+   - [Universal XML Scraper](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper) compatible windows [Tuto video](https://www.youtube.com/watch?v=vV8DxtdOCaU&index=15&list=PL2oNQ0AT7fx2ExiSNrfHUzga5GnogI4sh)
    - Scrapper avec l'outil à intégrer de recalbox.
 
 ### Hasher vos roms
