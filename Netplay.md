@@ -66,6 +66,7 @@ Le HASH est une empreinte numérique unique pour une meilleure reconnaissance lo
 - Thomson 08
 - Lynx
 - VirtualBoy
+- Sinclair - ZX 81
 
 ### Netplay Non compatible   
    
