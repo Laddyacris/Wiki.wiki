@@ -7,7 +7,7 @@ Les émulateurs standalones ne sont pas compatibles : Dreamcast, Moonlight, N64 
 ### Bien commencer   
 
 - Utilisation des fullromsets no-intro pour consoles conseillés   
-  - Définition no-intro :    
+  - Définition no-intro : no-intro.org   
 
 ### Trier les romsets   
 
@@ -19,14 +19,19 @@ Les émulateurs standalones ne sont pas compatibles : Dreamcast, Moonlight, N64 
 
 ### Vérifier vos romsets à l'aide d'un fichier dat.
 
-- Romulus
-- Clrmamapro
-- Romxxxx
+- Fichiers dat
+  - Télécharger les fichiers dat de votre console sur : datomatic.no-intro.org
+
+- Logiciels :   
+  - Romulus
+  - Clrmamapro
+  - Romxxxx
 
 ### Scraper vos romsets 
+
 - Scrapper vos roms avec des logiciels dédiés : 
-   - Skraper compatible windows/Linux et bientôt Mac.
-     - Conseil : conserver de le plus d'information dans le titre de vos jeux (Metadata exemple : Hack Region traduction )   
+ Conserver  plus d'information dans le titre de vos jeux (Metadata exemple : Hack Region traduction )
+   - Skraper compatible windows/Linux et bientôt Mac.   
    - Universal XML Screenscraper compatible windows
    - Scrapper avec l'outil à intégrer de recalbox.
 
