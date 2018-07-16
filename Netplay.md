@@ -43,14 +43,15 @@ Le HASH est une empreinte numérique unique pour une meilleure reconnaissance lo
 ### Compatibilité Netplay :  
   
 - Arcades : 
-  - Fba_libretro
-  - mame 2003
-  - neogeo 
+  - Fba_libretro (core fba_libretro 0.2.97.43)
+  - mame 2003 (core mame_078)
+  - neogeo (core fba libretro 0.2.97.43)
 
 - Consoles : 
-  - mastersystem
-  - megadrive
+  - mastersystem (picodrive)
+  - megadrive (picodrive)
   - nes
+  - snes (snes9x - enable multitap)
   - pcengine 
   - sega32x
   - sg1000 
