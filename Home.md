@@ -30,3 +30,7 @@ Vous trouverez ici dans tutoriels en cours de rédaction pour recalboxOS.
 - [retroachievements](https://github.com/Laddyacris/Wiki/wiki/RetroAchievements)
 - [recalbox manager](https://github.com/Laddyacris/Wiki/wiki/Recalbox-Manager)
 - [HDMI VERS VGA](https://github.com/Laddyacris/Wiki/wiki/Configuration-r%C3%A9solution-%C3%A9cran-avec-adaptateur-HDMI-vers-VGA)   
+
+### Netplay
+
+- [Conseils pour bien démarrer](https://github.com/Laddyacris/Wiki/wiki/netplay)
