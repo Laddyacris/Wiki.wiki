@@ -69,6 +69,14 @@ Le HASH est une empreinte numérique unique pour une meilleure reconnaissance lo
 - Sinclair - ZX 81
 - Neo Geo Pocket / COLOR
 
+- Pour activer le netplay : 
+   
+Editer le fichier recalbox.conf et ajouter le nom du core dans cette ligne : 
+```
+global.netplay.systems=fba_libretro,mame,mastersystem,megadrive,neogeo,nes,pcengine,sega32x,sg1000,snes,supergrafx
+```
+
+
 ### Netplay Non compatible   
    
 - Consoles :   
