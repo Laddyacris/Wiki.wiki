@@ -6,7 +6,7 @@ Editer le fichier `/system/configs/advancemame/advmame.rc.origin`
 Ajouter ses différentes lignes :    
    
 ```
-dir_artwork /recalbox/share/system/.advmame/artwork
+dir_artwork /recalbox/share/overlays/advmame
 display_artwork_backdrop yes
 display_artwork_bezel yes
 display_artwork_crop no
