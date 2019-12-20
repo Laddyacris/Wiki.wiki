@@ -37,4 +37,4 @@ Vous trouverez ici dans tutoriels en cours de rédaction pour recalboxOS.
 - [Conseils pour bien démarrer](https://github.com/Laddyacris/Wiki/wiki/netplay)
 
 ### Gpi Case 
-- [Kit Modd pile rechargeable | Kit pile rechargeable]
+- [[Kit Modd pile rechargeable | Kit pile rechargeable]]
