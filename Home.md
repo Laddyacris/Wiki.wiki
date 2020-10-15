@@ -4,6 +4,7 @@ Vous trouverez ici dans tutoriels en cours de rédaction pour recalboxOS.
  
 ## WIP  
 
+-[Netflix Kodi NFAuthentification](https://github.com/Laddyacris/Wiki/wiki/Tuto-NetflixNFAuthentication)
 ## Arcades   
     
 ### Clrmamepro   
